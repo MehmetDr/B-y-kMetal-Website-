@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-body bg-industrial-900 text-white antialiased;
+    margin: 0;
+    padding: 0;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center gap-2 px-6 py-3 bg-gradient-orange text-white font-body font-semibold rounded-lg 
+           transition-all duration-300 hover:shadow-glow-orange hover:scale-105 active:scale-95;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center gap-2 px-6 py-3 border-2 border-accent-orange text-accent-orange font-body font-semibold 
+           rounded-lg transition-all duration-300 hover:bg-accent-orange hover:text-white hover:shadow-glow-orange active:scale-95;
+  }
+
+  .btn-green {
+    @apply inline-flex items-center gap-2 px-6 py-3 bg-gradient-green text-white font-body font-semibold rounded-lg 
+           transition-all duration-300 hover:shadow-glow-green hover:scale-105 active:scale-95;
+  }
+
+  .card-industrial {
+    @apply bg-industrial-800 border border-industrial-700 rounded-xl p-6 shadow-industrial 
+           transition-all duration-300 hover:border-accent-orange/40 hover:shadow-glow-orange;
+  }
+
+  .section-padding {
+    @apply py-20 px-4 sm:px-6 lg:px-8;
+  }
+
+  .container-custom {
+    @apply max-w-7xl mx-auto;
+  }
+
+  .section-title {
+    @apply font-heading text-5xl lg:text-6xl text-white leading-none tracking-wide;
+  }
+
+  .section-subtitle {
+    @apply font-body text-metal text-lg leading-relaxed;
+  }
+
+  .accent-line {
+    @apply w-16 h-1 bg-gradient-orange rounded-full;
+  }
+}
+
+@layer utilities {
+  .text-gradient-orange {
+    @apply bg-gradient-orange bg-clip-text text-transparent;
+  }
+
+  .text-gradient-green {
+    @apply bg-gradient-green bg-clip-text text-transparent;
+  }
+
+  .glass-dark {
+    background: rgba(29, 29, 29, 0.8);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+
+  .metal-texture {
+    background-image: 
+      repeating-linear-gradient(
+        45deg,
+        transparent,
+        transparent 2px,
+        rgba(148, 163, 184, 0.03) 2px,
+        rgba(148, 163, 184, 0.03) 4px
+      );
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+::-webkit-scrollbar-thumb {
+  background: #f97316;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ea580c;
+}
