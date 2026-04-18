@@ -3,6 +3,7 @@ import { HelmetProvider } from 'react-helmet-async'
 import Layout from './components/layout/Layout'
 import HeroSection from './components/sections/HeroSection'
 import ServicesSection from './components/sections/ServicesSection'
+import CableBreakingPage from './pages/CableBreakingPage'
 
 // ── Placeholder pages (will be replaced step by step) ──────────────
 function ComingSoon({ title }) {
@@ -29,7 +30,6 @@ function HomePage() {
 }
 function AboutPage()         { return <ComingSoon title="Hakkımızda"   /> }
 function ServicesPage()      { return <ComingSoon title="Hizmetler"    /> }
-function CableBreakingPage() { return <ComingSoon title="Kablo Kırma"  /> }
 function ContactPage()       { return <ComingSoon title="İletişim"     /> }
 function NotFoundPage()      { return <ComingSoon title="404 — Sayfa Bulunamadı" /> }
 
