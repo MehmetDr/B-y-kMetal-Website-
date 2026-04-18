@@ -2,6 +2,7 @@ import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
 import { HelmetProvider } from 'react-helmet-async'
 import Layout from './components/layout/Layout'
 import HeroSection from './components/sections/HeroSection'
+import ServicesSection from './components/sections/ServicesSection'
 
 // ── Placeholder pages (will be replaced step by step) ──────────────
 function ComingSoon({ title }) {
@@ -18,7 +19,14 @@ function ComingSoon({ title }) {
 }
 
 // ── Real pages ──────────────────────────────────────────────────────
-function HomePage()          { return <HeroSection /> }
+function HomePage() {
+  return (
+    <>
+      <HeroSection />
+      <ServicesSection />
+    </>
+  )
+}
 function AboutPage()         { return <ComingSoon title="Hakkımızda"   /> }
 function ServicesPage()      { return <ComingSoon title="Hizmetler"    /> }
 function CableBreakingPage() { return <ComingSoon title="Kablo Kırma"  /> }
