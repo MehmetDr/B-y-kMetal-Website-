@@ -1,8 +1,9 @@
 import Navbar from './Navbar'
 import Footer from './Footer'
+import WhatsAppFloat from '../ui/WhatsAppFloat'
 
 /**
- * Layout — Navbar + main content + Footer
+ * Layout — Navbar + main content + Footer + global WhatsApp float button
  * All pages are wrapped with this component.
  */
 export default function Layout({ children }) {
@@ -13,6 +14,8 @@ export default function Layout({ children }) {
         {children}
       </main>
       <Footer />
+      {/* Floating WhatsApp CTA — fixed, visible on all pages */}
+      <WhatsAppFloat />
     </div>
   )
 }
