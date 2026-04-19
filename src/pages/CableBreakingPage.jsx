@@ -1,5 +1,5 @@
 import { useRef } from 'react'
-import { Helmet } from 'react-helmet-async'
+import SEO from '../components/ui/SEO'
 import { Link } from 'react-router-dom'
 import { motion, useInView } from 'framer-motion'
 import {
@@ -580,13 +580,10 @@ function CableCTASection() {
 export default function CableBreakingPage() {
   return (
     <>
-      <Helmet>
-        <title>Kablo Kırma Hizmeti | Bıyık Metal Hurdacılık</title>
-        <meta
-          name="description"
-          content="İstanbul'da profesyonel kablo kırma hizmeti. %99 saf bakır ve alüminyum geri kazanımı, saatlik 2 ton kapasite, ücretsiz keşif ve aynı gün ödeme garantisi."
-        />
-      </Helmet>
+      <SEO 
+        title="Kablo Kırma Hizmeti"
+        description="İstanbul'da profesyonel kablo kırma hizmeti. %99 saf bakır ve alüminyum geri kazanımı, saatlik 2 ton kapasite, ücretsiz keşif ve aynı gün ödeme garantisi."
+      />
 
       <CableHero />
       <ProcessSection />

@@ -4,6 +4,7 @@ import Layout from './components/layout/Layout'
 import HeroSection from './components/sections/HeroSection'
 import ServicesSection from './components/sections/ServicesSection'
 import AboutPreviewSection from './components/sections/AboutPreviewSection'
+import SEO from './components/ui/SEO'
 import CableBreakingPage from './pages/CableBreakingPage'
 import AboutPage from './pages/AboutPage'
 import ContactPage from './pages/ContactPage'
@@ -26,13 +27,29 @@ function ComingSoon({ title }) {
 function HomePage() {
   return (
     <>
+      <SEO 
+        title="Bıyık Metal | Hurda Alımı, Geri Dönüşüm ve Kablo Kırma"
+        description="İstanbul hurdacı arayışınızda 15 yıllık tecrübemizle yanınızdayız. Kablo kırma, bakır, alüminyum ve demir hurda alımı en iyi fiyat garantisiyle."
+      />
       <HeroSection />
       <ServicesSection />
       <AboutPreviewSection />
     </>
   )
 }
-function ServicesPage()      { return <ComingSoon title="Hizmetler"    /> }
+function ServicesPage() {
+  return (
+    <>
+      <SEO 
+        title="Hizmetlerimiz"
+        description="Bıyık Metal hurda alım satım, fabrika sökümü, kablo kırma ve metal geri dönüşüm hizmetleri."
+      />
+      <div className="pt-24 lg:pt-32 pb-12">
+        <ServicesSection />
+      </div>
+    </>
+  )
+}
 function NotFoundPage()      { return <ComingSoon title="404 — Sayfa Bulunamadı" /> }
 
 // ── App ─────────────────────────────────────────────────────────────

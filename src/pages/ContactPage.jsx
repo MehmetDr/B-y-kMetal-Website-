@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Helmet } from 'react-helmet-async'
+import SEO from '../components/ui/SEO'
 import { motion } from 'framer-motion'
 import {
   MapPin, PhoneCall, Mail, Clock, Send,
@@ -269,13 +269,10 @@ function ContactMap() {
 export default function ContactPage() {
   return (
     <>
-      <Helmet>
-        <title>İletişim | Bıyık Metal Hurdacılık</title>
-        <meta
-          name="description"
-          content="Bıyık Metal Hurdacılık iletişim bilgileri. Adres, telefon ve WhatsApp üzerinden anında fiyat teklifi alabilirsiniz."
-        />
-      </Helmet>
+      <SEO 
+        title="İletişim"
+        description="Bıyık Metal Hurdacılık iletişim bilgileri. Adres, telefon ve WhatsApp üzerinden anında fiyat teklifi alabilirsiniz."
+      />
 
       <ContactHero />
 

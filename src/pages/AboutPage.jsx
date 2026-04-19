@@ -1,5 +1,5 @@
 import { useRef, useEffect } from 'react'
-import { Helmet } from 'react-helmet-async'
+import SEO from '../components/ui/SEO'
 import { Link } from 'react-router-dom'
 import { motion, useInView } from 'framer-motion'
 import {
@@ -517,13 +517,10 @@ function WhyUsSection() {
 export default function AboutPage() {
   return (
     <>
-      <Helmet>
-        <title>Hakkımızda | Bıyık Metal Hurdacılık</title>
-        <meta
-          name="description"
-          content="Bıyık Metal Hurdacılık hakkında — 15 yıldır İstanbul'da güvenilir hurda alım, satım ve kablo kırma hizmetleri. Dürüst tartım, aynı gün ödeme, çevre dostu geri dönüşüm."
-        />
-      </Helmet>
+      <SEO 
+        title="Hakkımızda"
+        description="Bıyık Metal Hurdacılık hakkında — 15 yıldır İstanbul'da güvenilir hurda alım, satım ve kablo kırma hizmetleri. Dürüst tartım, aynı gün ödeme, çevre dostu geri dönüşüm."
+      />
 
       <AboutHero />
       <AboutStorySection />
