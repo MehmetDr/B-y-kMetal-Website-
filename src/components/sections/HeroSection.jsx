@@ -64,16 +64,16 @@ function StatItem({ value, suffix = '', label, delay = 0 }) {
   return (
     <motion.div
       className="flex flex-col items-center text-center px-6 py-4 rounded-2xl
-                 bg-industrial-800/40 border border-industrial-600/60 backdrop-blur-sm
-                 hover:border-accent-orange/40 transition-colors duration-300"
+                 bg-white/40 border border-slate-200/60 backdrop-blur-sm
+                 hover:border-primary-blue/40 transition-colors duration-300"
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ delay: 1.0 + delay / 1000, duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
     >
-      <span className="font-heading text-4xl lg:text-5xl text-accent-orange leading-none">
+      <span className="font-heading text-4xl lg:text-5xl text-primary-blue leading-none">
         <span ref={countRef}>0</span>{suffix}
       </span>
-      <span className="font-body text-metal-400 text-xs mt-1.5 uppercase tracking-widest">
+      <span className="font-body text-slate-500 text-xs mt-1.5 uppercase tracking-widest">
         {label}
       </span>
     </motion.div>
@@ -94,7 +94,7 @@ export default function HeroSection() {
       {/* 1. Base dark */}
       <div className="absolute inset-0 bg-industrial-950" />
 
-      {/* 2. Radial orange glow — top-left (light source) */}
+      {/* 2. Radial blue glow — top-left (light source) */}
       <div
         className="absolute inset-0 pointer-events-none"
         style={{
@@ -144,12 +144,12 @@ export default function HeroSection() {
 
           {/* Spinning ring — top right */}
           <motion.div
-            className="absolute top-16 right-[12%] w-24 h-24 rounded-full border border-accent-orange/15 pointer-events-none"
+            className="absolute top-16 right-[12%] w-24 h-24 rounded-full border border-primary-blue/15 pointer-events-none"
             animate={{ rotate: 360 }}
             transition={{ duration: 20, repeat: Infinity, ease: 'linear' }}
           />
           <motion.div
-            className="absolute top-16 right-[12%] w-16 h-16 rounded-full border border-accent-orange/10 pointer-events-none"
+            className="absolute top-16 right-[12%] w-16 h-16 rounded-full border border-primary-blue/10 pointer-events-none"
             style={{ top: 'calc(4rem + 1rem)', right: 'calc(12% + 1rem)' }}
             animate={{ rotate: -360 }}
             transition={{ duration: 14, repeat: Infinity, ease: 'linear' }}
@@ -170,8 +170,8 @@ export default function HeroSection() {
           <motion.div variants={itemVariants} className="mb-6">
             <span className="section-eyebrow">
               <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent-orange opacity-75" />
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-accent-orange" />
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary-blue opacity-75" />
+                <span className="relative inline-flex rounded-full h-2 w-2 bg-primary-blue" />
               </span>
               İstanbul'un Güvenilir Hurda Ortağı
             </span>
@@ -180,14 +180,14 @@ export default function HeroSection() {
           {/* Main heading */}
           <motion.h1
             variants={itemVariants}
-            className="font-heading text-display-2xl text-white leading-none tracking-wide mb-6"
+            className="font-heading text-display-2xl text-slate-900 leading-none tracking-wide mb-6"
           >
             METAL{' '}
             <span className="relative">
-              <span className="text-gradient-orange">HURDALARI</span>
+              <span className="text-gradient-blue">HURDALARI</span>
               {/* Underline accent */}
               <motion.span
-                className="absolute -bottom-2 left-0 h-1 bg-gradient-orange rounded-full"
+                className="absolute -bottom-2 left-0 h-1 bg-gradient-blue rounded-full"
                 initial={{ width: 0 }}
                 animate={{ width: '100%' }}
                 transition={{ delay: 0.9, duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
@@ -204,9 +204,9 @@ export default function HeroSection() {
             className="section-subtitle mb-10"
           >
             Bıyık Metal Hurdacılık olarak; demir, bakır, alüminyum ve kablo hurdasını{' '}
-            <strong className="text-metal-300 font-semibold">en yüksek fiyatla</strong> satın alıyor,
+            <strong className="text-slate-600 font-semibold">en yüksek fiyatla</strong> satın alıyor,
             profesyonel kablo kırma hizmetiyle atık malzemenizi{' '}
-            <strong className="text-accent-orange font-semibold">ham maddeye</strong> dönüştürüyoruz.
+            <strong className="text-primary-blue font-semibold">ham maddeye</strong> dönüştürüyoruz.
           </motion.p>
 
           {/* CTA Buttons */}
@@ -249,7 +249,7 @@ export default function HeroSection() {
                 animate="visible"
                 className="badge-metal flex items-center gap-1.5"
               >
-                <Icon className="w-3.5 h-3.5 text-accent-orange shrink-0" />
+                <Icon className="w-3.5 h-3.5 text-primary-blue shrink-0" />
                 {label}
               </motion.span>
             ))}
@@ -277,9 +277,9 @@ export default function HeroSection() {
           animate={{ opacity: 1 }}
           transition={{ delay: 2, duration: 0.8 }}
         >
-          <span className="font-body text-metal-500 text-xs uppercase tracking-widest">Kaydır</span>
+          <span className="font-body text-slate-400 text-xs uppercase tracking-widest">Kaydır</span>
           <motion.div
-            className="w-px h-10 bg-gradient-to-b from-accent-orange/60 to-transparent"
+            className="w-px h-10 bg-gradient-to-b from-primary-blue/60 to-transparent"
             animate={{ scaleY: [0, 1, 0], originY: 0 }}
             transition={{ duration: 1.6, repeat: Infinity, ease: 'easeInOut', delay: 2 }}
           />

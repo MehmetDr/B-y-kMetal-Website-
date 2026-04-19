@@ -52,14 +52,14 @@ export default function Navbar() {
               className="flex items-center gap-3 group"
               aria-label="Bıyık Metal Hurdacılık Ana Sayfa"
             >
-              <div className="flex items-center justify-center w-10 h-10 rounded-xl bg-gradient-orange shadow-glow-orange-sm group-hover:shadow-glow-orange transition-all duration-300">
-                <Zap className="w-5 h-5 text-white" />
+              <div className="flex items-center justify-center w-10 h-10 rounded-xl bg-gradient-blue shadow-glow-blue-sm group-hover:shadow-glow-blue transition-all duration-300">
+                <Zap className="w-5 h-5 text-slate-900" />
               </div>
               <div className="flex flex-col leading-none">
-                <span className="font-heading text-2xl text-white tracking-wider leading-none">
+                <span className="font-heading text-2xl text-slate-900 tracking-wider leading-none">
                   BIYIK METAL
                 </span>
-                <span className="font-body text-[10px] text-metal-400 tracking-[0.2em] uppercase">
+                <span className="font-body text-[10px] text-slate-500 tracking-[0.2em] uppercase">
                   Hurdacılık
                 </span>
               </div>
@@ -74,7 +74,7 @@ export default function Navbar() {
                     role="menuitem"
                     id={`nav-${link.label.toLowerCase().replace(/\s+/g, '-').replace(/[İÇŞĞÜÖıçşğüö]/g, c =>
                       ({ İ:'i', Ç:'c', Ş:'s', Ğ:'g', Ü:'u', Ö:'o', ı:'i', ç:'c', ş:'s', ğ:'g', ü:'u', ö:'o' })[c] || c)}`}
-                    className={`nav-link ${isActive(link.to) ? 'nav-link-active text-white' : ''}`}
+                    className={`nav-link ${isActive(link.to) ? 'nav-link-active text-slate-900' : ''}`}
                   >
                     {link.label}
                   </Link>
@@ -99,7 +99,7 @@ export default function Navbar() {
             {/* ── Mobile Hamburger ──────────────────── */}
             <button
               id="navbar-mobile-toggle"
-              className="lg:hidden flex items-center justify-center w-10 h-10 rounded-xl border border-industrial-600 text-metal-300 hover:text-white hover:border-metal-400 transition-all duration-300"
+              className="lg:hidden flex items-center justify-center w-10 h-10 rounded-xl border border-slate-200 text-slate-600 hover:text-slate-900 hover:border-metal-400 transition-all duration-300"
               onClick={() => setIsOpen(!isOpen)}
               aria-label={isOpen ? 'Menüyü Kapat' : 'Menüyü Aç'}
               aria-expanded={isOpen}
@@ -150,7 +150,7 @@ export default function Navbar() {
             {/* Drawer panel */}
             <motion.div
               id="mobile-menu-drawer"
-              className="fixed top-0 right-0 bottom-0 z-50 w-80 max-w-[85vw] glass-darker border-l border-industrial-600 lg:hidden"
+              className="fixed top-0 right-0 bottom-0 z-50 w-80 max-w-[85vw] glass-darker border-l border-slate-200 lg:hidden"
               initial={{ x: '100%' }}
               animate={{ x: 0 }}
               exit={{ x: '100%' }}
@@ -160,14 +160,14 @@ export default function Navbar() {
                 {/* Drawer header */}
                 <div className="flex items-center justify-between mb-8">
                   <div className="flex items-center gap-3">
-                    <div className="flex items-center justify-center w-8 h-8 rounded-lg bg-gradient-orange">
-                      <Zap className="w-4 h-4 text-white" />
+                    <div className="flex items-center justify-center w-8 h-8 rounded-lg bg-gradient-blue">
+                      <Zap className="w-4 h-4 text-slate-900" />
                     </div>
-                    <span className="font-heading text-xl text-white tracking-wider">BIYIK METAL</span>
+                    <span className="font-heading text-xl text-slate-900 tracking-wider">BIYIK METAL</span>
                   </div>
                   <button
                     id="mobile-menu-close"
-                    className="flex items-center justify-center w-8 h-8 rounded-lg text-metal-400 hover:text-white transition-colors"
+                    className="flex items-center justify-center w-8 h-8 rounded-lg text-slate-500 hover:text-slate-900 transition-colors"
                     onClick={() => setIsOpen(false)}
                     aria-label="Menüyü Kapat"
                   >
@@ -190,11 +190,11 @@ export default function Navbar() {
                           id={`mobile-nav-${i}`}
                           className={`flex items-center gap-3 px-4 py-3.5 rounded-xl font-body font-medium text-base transition-all duration-200 ${
                             isActive(link.to)
-                              ? 'bg-accent-orange/15 text-accent-orange border border-accent-orange/30'
-                              : 'text-metal-300 hover:text-white hover:bg-industrial-700'
+                              ? 'bg-primary-blue/15 text-primary-blue border border-primary-blue/30'
+                              : 'text-slate-600 hover:text-slate-900 hover:bg-slate-100'
                           }`}
                         >
-                          <span className="w-1.5 h-1.5 rounded-full bg-accent-orange shrink-0" />
+                          <span className="w-1.5 h-1.5 rounded-full bg-primary-blue shrink-0" />
                           {link.label}
                         </Link>
                       </motion.li>
@@ -203,7 +203,7 @@ export default function Navbar() {
                 </nav>
 
                 {/* Drawer CTA */}
-                <div className="mt-6 pt-6 border-t border-industrial-600 space-y-3">
+                <div className="mt-6 pt-6 border-t border-slate-200 space-y-3">
                   <a
                     href={`https://wa.me/${WHATSAPP_NUMBER}`}
                     target="_blank"
@@ -214,7 +214,7 @@ export default function Navbar() {
                     <Phone className="w-4 h-4" />
                     WhatsApp'tan Ulaş
                   </a>
-                  <p className="text-metal-500 text-xs text-center font-body">
+                  <p className="text-slate-400 text-xs text-center font-body">
                     Pazartesi – Cumartesi, 08:00 – 18:00
                   </p>
                 </div>

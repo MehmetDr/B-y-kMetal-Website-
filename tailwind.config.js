@@ -8,17 +8,19 @@ export default {
     extend: {
       // ─── Color Palette ───────────────────────────────────────────────
       colors: {
-        // Deep industrial dark tones
-        'industrial': {
-          950: '#0a0a0a',
-          900: '#141414',
-          800: '#1e1e1e',
-          750: '#242424',
-          700: '#2d2d2d',
-          600: '#3a3a3a',
-          500: '#525252',
-          400: '#737373',
-          300: '#a3a3a3',
+        // Light corporate background & surface tones (Slate used as default, keeping primary-blue here)
+        'primary-blue': {
+          DEFAULT: '#005A9C', // Professional corporate blue
+          50:  '#f0f8ff',
+          100: '#e0f0fe',
+          200: '#bae0fd',
+          300: '#7cc5fa',
+          400: '#38a5f4',
+          500: '#0ea5e9',
+          600: '#0284c7',
+          700: '#0369a1',
+          800: '#075985',
+          900: '#005A9C', 
         },
         // Metallic silver tones
         'metal': {
@@ -31,31 +33,18 @@ export default {
           500: '#64748b',
           600: '#475569',
         },
-        // Accent: Industrial Orange (CTA, highlights)
-        'accent-orange': {
-          DEFAULT: '#f97316',
-          50:  '#fff7ed',
-          100: '#ffedd5',
-          200: '#fed7aa',
-          300: '#fdba74',
-          400: '#fb923c',
-          500: '#f97316',
-          600: '#ea580c',
-          700: '#c2410c',
-          800: '#9a3412',
-        },
         // Accent: Eco Green (recycling, environment)
         'accent-green': {
-          DEFAULT: '#22c55e',
-          50:  '#f0fdf4',
-          100: '#dcfce7',
-          200: '#bbf7d0',
-          300: '#86efac',
-          400: '#4ade80',
-          500: '#22c55e',
-          600: '#16a34a',
-          700: '#15803d',
-          800: '#166534',
+          DEFAULT: '#8DC63F', // Reiling style vibrant green
+          50:  '#f4fbe8',
+          100: '#e6f7cc',
+          200: '#ccee99',
+          300: '#b1e466',
+          400: '#96d933',
+          500: '#8DC63F',
+          600: '#6a9b2b',
+          700: '#4a6f1c',
+          800: '#2f480f',
         },
       },
 
@@ -74,15 +63,15 @@ export default {
 
       // ─── Gradients ───────────────────────────────────────────────────
       backgroundImage: {
-        'gradient-industrial':   'linear-gradient(135deg, #141414 0%, #1e1e1e 50%, #141414 100%)',
-        'gradient-dark':         'linear-gradient(180deg, #0a0a0a 0%, #141414 100%)',
-        'gradient-hero':         'linear-gradient(to bottom, rgba(10,10,10,0.55) 0%, rgba(10,10,10,0.92) 100%)',
-        'gradient-orange':       'linear-gradient(135deg, #f97316 0%, #ea580c 100%)',
-        'gradient-orange-soft':  'linear-gradient(135deg, #fb923c 0%, #f97316 100%)',
-        'gradient-green':        'linear-gradient(135deg, #22c55e 0%, #16a34a 100%)',
-        'gradient-metal':        'linear-gradient(135deg, #94a3b8 0%, #64748b 100%)',
-        'gradient-card':         'linear-gradient(145deg, #1e1e1e 0%, #242424 100%)',
-        'gradient-section':      'radial-gradient(ellipse at top, #1e1e1e 0%, #0a0a0a 70%)',
+        'gradient-industrial':   'linear-gradient(135deg, #f8fafc 0%, #f1f5f9 50%, #f8fafc 100%)',
+        'gradient-dark':         'linear-gradient(180deg, #f8fafc 0%, #e2e8f0 100%)',
+        'gradient-hero':         'linear-gradient(to bottom, rgba(255,255,255,0.8) 0%, rgba(255,255,255,0.95) 100%)',
+        'gradient-blue':         'linear-gradient(135deg, #0ea5e9 0%, #005A9C 100%)',
+        'gradient-blue-soft':    'linear-gradient(135deg, #38a5f4 0%, #0ea5e9 100%)',
+        'gradient-green':        'linear-gradient(135deg, #8DC63F 0%, #6a9b2b 100%)',
+        'gradient-metal':        'linear-gradient(135deg, #e2e8f0 0%, #cbd5e1 100%)',
+        'gradient-card':         'linear-gradient(145deg, #ffffff 0%, #f8fafc 100%)',
+        'gradient-section':      'radial-gradient(ellipse at top, #ffffff 0%, #f1f5f9 70%)',
         'noise':                 "url(\"data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E\")",
       },
 
@@ -104,14 +93,14 @@ export default {
 
       // ─── Box Shadows ─────────────────────────────────────────────────
       boxShadow: {
-        'glow-orange':    '0 0 20px rgba(249, 115, 22, 0.45), 0 0 60px rgba(249, 115, 22, 0.15)',
-        'glow-orange-sm': '0 0 10px rgba(249, 115, 22, 0.35)',
-        'glow-green':     '0 0 20px rgba(34, 197, 94, 0.45), 0 0 60px rgba(34, 197, 94, 0.15)',
-        'glow-green-sm':  '0 0 10px rgba(34, 197, 94, 0.30)',
-        'industrial':     '0 4px 24px rgba(0,0,0,0.7)',
-        'industrial-lg':  '0 8px 48px rgba(0,0,0,0.8)',
-        'card-hover':     '0 8px 32px rgba(249, 115, 22, 0.2)',
-        'inset-metal':    'inset 0 1px 0 rgba(148, 163, 184, 0.1)',
+        'glow-blue':      '0 0 20px rgba(0, 90, 156, 0.45), 0 0 60px rgba(0, 90, 156, 0.15)',
+        'glow-blue-sm':   '0 0 10px rgba(0, 90, 156, 0.35)',
+        'glow-green':     '0 0 20px rgba(141, 198, 63, 0.45), 0 0 60px rgba(141, 198, 63, 0.15)',
+        'glow-green-sm':  '0 0 10px rgba(141, 198, 63, 0.30)',
+        'industrial':     '0 4px 24px rgba(0,0,0,0.05)',
+        'industrial-lg':  '0 8px 48px rgba(0,0,0,0.08)',
+        'card-hover':     '0 8px 32px rgba(0, 90, 156, 0.12)',
+        'inset-metal':    'inset 0 1px 0 rgba(255, 255, 255, 0.5)',
       },
 
       // ─── Border Radius ───────────────────────────────────────────────

@@ -14,7 +14,7 @@ function ComingSoon({ title }) {
   return (
     <section className="min-h-[60vh] flex flex-col items-center justify-center section-padding text-center">
       <span className="section-eyebrow mb-4">🔩 Bıyık Metal</span>
-      <h1 className="section-title text-gradient-orange">{title}</h1>
+      <h1 className="section-title text-gradient-blue">{title}</h1>
       <div className="accent-line mx-auto mt-4" />
       <p className="section-subtitle mt-6 mx-auto">
         Bu bölüm yakında yayına alınacak. Lütfen bekleyin.

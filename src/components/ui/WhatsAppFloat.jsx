@@ -42,8 +42,8 @@ export default function WhatsAppFloat() {
           <motion.span
             key="tooltip"
             className="mr-3 px-3.5 py-2 rounded-xl
-                       bg-[#111] border border-industrial-600
-                       font-body text-white text-sm font-medium
+                       bg-[#111] border border-slate-200
+                       font-body text-slate-900 text-sm font-medium
                        shadow-industrial whitespace-nowrap pointer-events-none"
             initial={{ opacity: 0, x: 12, scale: 0.9 }}
             animate={{ opacity: 1, x: 0, scale: 1 }}
@@ -81,7 +81,7 @@ export default function WhatsAppFloat() {
           aria-label="WhatsApp ile iletişime geç"
           title="WhatsApp'tan Ulaş"
           className="relative flex items-center justify-center w-16 h-16 rounded-full
-                     bg-[#25D366] text-white
+                     bg-[#25D366] text-slate-900
                      shadow-[0_8px_32px_rgba(37,211,102,0.55)]
                      transition-shadow duration-300"
           onHoverStart={() => setHovered(true)}

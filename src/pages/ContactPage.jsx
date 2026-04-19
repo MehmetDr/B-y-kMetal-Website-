@@ -47,8 +47,8 @@ function ContactHero() {
           <motion.span variants={fadeUp()} className="section-eyebrow mb-4 block justify-center">
             İletişim
           </motion.span>
-          <motion.h1 variants={fadeUp(0.05)} className="font-heading text-6xl lg:text-7xl text-white leading-none tracking-wider mb-6">
-            BİZE <span className="text-gradient-orange">ULAŞIN</span>
+          <motion.h1 variants={fadeUp(0.05)} className="font-heading text-6xl lg:text-7xl text-slate-900 leading-none tracking-wider mb-6">
+            BİZE <span className="text-gradient-blue">ULAŞIN</span>
           </motion.h1>
           <motion.p variants={fadeUp(0.1)} className="section-subtitle">
             Metal hurda alım/satımı, kablo kırma veya fiyat teklifi için bizimle iletişime geçin. Uzman ekibimiz size en kısa sürede dönüş yapacaktır.
@@ -90,13 +90,13 @@ function ContactInfoCards() {
           <motion.div
             key={item.title}
             variants={fadeUp()}
-            className="p-5 rounded-2xl bg-industrial-800/40 border border-industrial-700 hover:border-accent-orange/40 transition-colors duration-300 group"
+            className="p-5 rounded-2xl bg-white/40 border border-industrial-700 hover:border-primary-blue/40 transition-colors duration-300 group"
           >
-            <div className="flex items-center justify-center w-10 h-10 rounded-xl bg-accent-orange/10 border border-accent-orange/20 text-accent-orange mb-4 group-hover:bg-accent-orange group-hover:text-white transition-all duration-300">
+            <div className="flex items-center justify-center w-10 h-10 rounded-xl bg-primary-blue/10 border border-primary-blue/20 text-primary-blue mb-4 group-hover:bg-primary-blue group-hover:text-slate-900 transition-all duration-300">
               <item.icon className="w-5 h-5" />
             </div>
-            <h3 className="font-heading text-lg text-white tracking-wide mb-2">{item.title}</h3>
-            <p className="font-body text-metal-400 text-sm whitespace-pre-line leading-relaxed">
+            <h3 className="font-heading text-lg text-slate-900 tracking-wide mb-2">{item.title}</h3>
+            <p className="font-body text-slate-500 text-sm whitespace-pre-line leading-relaxed">
               {item.content}
             </p>
           </motion.div>
@@ -115,8 +115,8 @@ function ContactInfoCards() {
               <MessageSquare className="w-6 h-6" />
             </div>
             <div className="text-left">
-              <p className="font-heading text-xl text-white tracking-wider leading-none mb-1">WhatsApp'tan Yaz</p>
-              <p className="font-body text-metal-400 text-xs text-accent-green/90">Anında Fiyat Teklifi Alın</p>
+              <p className="font-heading text-xl text-slate-900 tracking-wider leading-none mb-1">WhatsApp'tan Yaz</p>
+              <p className="font-body text-slate-500 text-xs text-accent-green/90">Anında Fiyat Teklifi Alın</p>
             </div>
           </div>
           <ArrowRight className="w-5 h-5 text-accent-green group-hover:translate-x-1 transition-transform" />
@@ -144,13 +144,13 @@ function ContactForm() {
       <motion.div
         initial={{ opacity: 0, scale: 0.95 }}
         animate={{ opacity: 1, scale: 1 }}
-        className="flex flex-col items-center justify-center h-full p-10 text-center rounded-3xl bg-industrial-800/20 border border-accent-green/30"
+        className="flex flex-col items-center justify-center h-full p-10 text-center rounded-3xl bg-white/20 border border-accent-green/30"
       >
         <div className="w-16 h-16 rounded-full bg-accent-green/20 flex items-center justify-center mb-6 text-accent-green">
           <CheckCircle2 className="w-8 h-8" />
         </div>
-        <h3 className="font-heading text-3xl text-white tracking-wide mb-3">MESAJINIZ İLETİLDİ</h3>
-        <p className="font-body text-metal-400 text-sm mb-6">
+        <h3 className="font-heading text-3xl text-slate-900 tracking-wide mb-3">MESAJINIZ İLETİLDİ</h3>
+        <p className="font-body text-slate-500 text-sm mb-6">
           Talebiniz başarıyla alınmıştır. İlgili ekibimiz en kısa sürede sizinle iletişime geçecektir.
         </p>
         <button
@@ -167,65 +167,65 @@ function ContactForm() {
     <motion.form
       variants={fadeUp(0.2)}
       onSubmit={handleSubmit}
-      className="p-8 lg:p-10 rounded-3xl bg-gradient-card border border-industrial-600 shadow-industrial space-y-5"
+      className="p-8 lg:p-10 rounded-3xl bg-gradient-card border border-slate-200 shadow-industrial space-y-5"
     >
-      <h3 className="font-heading text-3xl text-white tracking-wider mb-6">FORM DOLDURUN</h3>
+      <h3 className="font-heading text-3xl text-slate-900 tracking-wider mb-6">FORM DOLDURUN</h3>
       
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
         <div className="space-y-1.5">
-          <label htmlFor="name" className="text-xs font-semibold text-metal-400 uppercase tracking-widest">Ad Soyad</label>
+          <label htmlFor="name" className="text-xs font-semibold text-slate-500 uppercase tracking-widest">Ad Soyad</label>
           <input
             type="text"
             id="name"
             name="name"
             required
-            className="w-full bg-industrial-900 border border-industrial-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-accent-orange focus:ring-1 focus:ring-accent-orange transition-all"
+            className="w-full bg-slate-50 border border-industrial-700 rounded-xl px-4 py-3 text-slate-900 focus:outline-none focus:border-primary-blue focus:ring-1 focus:ring-primary-blue transition-all"
             placeholder="Adınız Soyadınız"
           />
         </div>
         <div className="space-y-1.5">
-          <label htmlFor="phone" className="text-xs font-semibold text-metal-400 uppercase tracking-widest">Telefon</label>
+          <label htmlFor="phone" className="text-xs font-semibold text-slate-500 uppercase tracking-widest">Telefon</label>
           <input
             type="tel"
             id="phone"
             name="phone"
             required
-            className="w-full bg-industrial-900 border border-industrial-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-accent-orange focus:ring-1 focus:ring-accent-orange transition-all"
+            className="w-full bg-slate-50 border border-industrial-700 rounded-xl px-4 py-3 text-slate-900 focus:outline-none focus:border-primary-blue focus:ring-1 focus:ring-primary-blue transition-all"
             placeholder="05XX XXX XX XX"
           />
         </div>
       </div>
 
       <div className="space-y-1.5">
-        <label htmlFor="email" className="text-xs font-semibold text-metal-400 uppercase tracking-widest">E-Posta (İsteğe Bağlı)</label>
+        <label htmlFor="email" className="text-xs font-semibold text-slate-500 uppercase tracking-widest">E-Posta (İsteğe Bağlı)</label>
         <input
           type="email"
           id="email"
           name="email"
-          className="w-full bg-industrial-900 border border-industrial-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-accent-orange focus:ring-1 focus:ring-accent-orange transition-all"
+          className="w-full bg-slate-50 border border-industrial-700 rounded-xl px-4 py-3 text-slate-900 focus:outline-none focus:border-primary-blue focus:ring-1 focus:ring-primary-blue transition-all"
           placeholder="ornek@mail.com"
         />
       </div>
 
       <div className="space-y-1.5">
-        <label htmlFor="topic" className="text-xs font-semibold text-metal-400 uppercase tracking-widest">Konu / Hurda Türü</label>
+        <label htmlFor="topic" className="text-xs font-semibold text-slate-500 uppercase tracking-widest">Konu / Hurda Türü</label>
         <input
           type="text"
           id="topic"
           name="topic"
-          className="w-full bg-industrial-900 border border-industrial-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-accent-orange focus:ring-1 focus:ring-accent-orange transition-all"
+          className="w-full bg-slate-50 border border-industrial-700 rounded-xl px-4 py-3 text-slate-900 focus:outline-none focus:border-primary-blue focus:ring-1 focus:ring-primary-blue transition-all"
           placeholder="Örn: Kablo Kırma, Bakır Hurda..."
         />
       </div>
 
       <div className="space-y-1.5">
-        <label htmlFor="message" className="text-xs font-semibold text-metal-400 uppercase tracking-widest">Mesajınız</label>
+        <label htmlFor="message" className="text-xs font-semibold text-slate-500 uppercase tracking-widest">Mesajınız</label>
         <textarea
           id="message"
           name="message"
           required
           rows={4}
-          className="w-full bg-industrial-900 border border-industrial-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-accent-orange focus:ring-1 focus:ring-accent-orange transition-all resize-y"
+          className="w-full bg-slate-50 border border-industrial-700 rounded-xl px-4 py-3 text-slate-900 focus:outline-none focus:border-primary-blue focus:ring-1 focus:ring-primary-blue transition-all resize-y"
           placeholder="Detaylı bilgi veya sorunuzu yazın..."
         />
       </div>
@@ -276,7 +276,7 @@ export default function ContactPage() {
 
       <ContactHero />
 
-      <section className="bg-industrial-900 section-padding -mt-10 lg:-mt-16 relative z-20">
+      <section className="bg-slate-50 section-padding -mt-10 lg:-mt-16 relative z-20">
         <div className="container-custom">
           <motion.div
             initial="hidden"
@@ -287,7 +287,7 @@ export default function ContactPage() {
             {/* Left Column: Info & Map Info */}
             <div className="space-y-10">
               <div>
-                <motion.h2 variants={fadeUp()} className="font-heading text-4xl text-white tracking-wide mb-6">
+                <motion.h2 variants={fadeUp()} className="font-heading text-4xl text-slate-900 tracking-wide mb-6">
                   BİLGİLERİMİZ
                 </motion.h2>
                 <motion.div variants={fadeUp()} className="accent-line mb-8" />

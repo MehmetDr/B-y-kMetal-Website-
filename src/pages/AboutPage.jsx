@@ -60,8 +60,8 @@ const STATS = [
 const VALUES = [
   {
     icon: Scale,
-    color: 'text-accent-orange',
-    bg:    'bg-accent-orange/10 border-accent-orange/25',
+    color: 'text-primary-blue',
+    bg:    'bg-primary-blue/10 border-primary-blue/25',
     title: 'Dürüst Tartım',
     desc:  'Kalibre edilmiş, sertifikalı basküllerimizle şeffaf tartım yapıyor; işlem tutanağını anında müşterilerimizle paylaşıyoruz.',
   },
@@ -74,15 +74,15 @@ const VALUES = [
   },
   {
     icon: Handshake,
-    color: 'text-metal-300',
-    bg:    'bg-metal-600/20 border-metal-600/30',
+    color: 'text-slate-600',
+    bg:    'bg-slate-300/20 border-slate-300/30',
     title: 'Güvenilir İş Ortağı',
     desc:  'On beş yılı aşkın sektör deneyimimiz ve binlerce memnun müşterimizle İstanbul\'un en güvenilir hurda ortaklarından biriyiz.',
   },
   {
     icon: Zap,
-    color: 'text-accent-orange',
-    bg:    'bg-accent-orange/10 border-accent-orange/25',
+    color: 'text-primary-blue',
+    bg:    'bg-primary-blue/10 border-primary-blue/25',
     title: 'Hızlı & Kolay',
     desc:  "Arayın veya WhatsApp'tan yazın — aynı gün keşif, 24 saat içinde ödeme. Bürokrasi yok, bekleme yok.",
   },
@@ -122,7 +122,7 @@ function AboutHero() {
 
       {/* Deco ring */}
       <motion.div
-        className="absolute top-16 right-[10%] w-40 h-40 rounded-full border border-accent-orange/10 pointer-events-none"
+        className="absolute top-16 right-[10%] w-40 h-40 rounded-full border border-primary-blue/10 pointer-events-none"
         animate={{ rotate: 360 }}
         transition={{ duration: 24, repeat: Infinity, ease: 'linear' }}
       />
@@ -135,25 +135,25 @@ function AboutHero() {
           className="max-w-3xl"
         >
           <motion.div variants={fadeUp(0)} className="flex items-center gap-2 mb-6 text-sm font-body">
-            <Link to="/" className="text-metal-500 hover:text-accent-orange transition-colors">Ana Sayfa</Link>
-            <span className="text-metal-600">/</span>
-            <span className="text-metal-400">Hakkımızda</span>
+            <Link to="/" className="text-slate-400 hover:text-primary-blue transition-colors">Ana Sayfa</Link>
+            <span className="text-slate-300">/</span>
+            <span className="text-slate-500">Hakkımızda</span>
           </motion.div>
 
           <motion.span variants={fadeUp(0.05)} className="section-eyebrow mb-5 block">
             <span className="relative flex h-2 w-2 mr-1">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent-orange opacity-75" />
-              <span className="relative inline-flex rounded-full h-2 w-2 bg-accent-orange" />
+              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary-blue opacity-75" />
+              <span className="relative inline-flex rounded-full h-2 w-2 bg-primary-blue" />
             </span>
             Bıyık Metal Hurdacılık
           </motion.span>
 
-          <motion.h1 variants={fadeUp(0.1)} className="font-heading text-display-2xl text-white leading-none tracking-wide mb-5">
+          <motion.h1 variants={fadeUp(0.1)} className="font-heading text-display-2xl text-slate-900 leading-none tracking-wide mb-5">
             15 YILLIK{' '}
             <span className="relative">
-              <span className="text-gradient-orange">DENEYİM</span>
+              <span className="text-gradient-blue">DENEYİM</span>
               <motion.span
-                className="absolute -bottom-2 left-0 h-1 bg-gradient-orange rounded-full"
+                className="absolute -bottom-2 left-0 h-1 bg-gradient-blue rounded-full"
                 initial={{ width: 0 }}
                 animate={{ width: '100%' }}
                 transition={{ delay: 0.9, duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
@@ -165,13 +165,13 @@ function AboutHero() {
 
           <motion.p variants={fadeUp(0.15)} className="section-subtitle mb-8">
             Metal hurda sektöründe{' '}
-            <strong className="text-metal-300 font-semibold">şeffaflık, dürüstlük ve çevresel sorumluluk</strong>{' '}
+            <strong className="text-slate-600 font-semibold">şeffaflık, dürüstlük ve çevresel sorumluluk</strong>{' '}
             ilkeleriyle faaliyet gösteren Bıyık Metal; İstanbul'da binlerce müşteriye güvenilir hurda alım, satım ve kablo kırma hizmetleri sunmaktadır.
           </motion.p>
 
           <motion.div variants={fadeUp(0.2)} className="flex flex-wrap gap-3">
             {['15+ Yıl', 'Lisanslı', '%100 Şeffaf', 'Çevre Dostu'].map((t) => (
-              <span key={t} className="badge-orange">{t}</span>
+              <span key={t} className="badge-blue">{t}</span>
             ))}
           </motion.div>
         </motion.div>
@@ -186,7 +186,7 @@ function AboutStorySection() {
   const inView = useInView(ref, { once: true, margin: '-60px 0px' })
 
   return (
-    <section id="hikayemiz" className="relative section-padding bg-industrial-900 overflow-hidden">
+    <section id="hikayemiz" className="relative section-padding bg-slate-50 overflow-hidden">
       <div className="absolute inset-0 pointer-events-none"
         style={{ background: 'radial-gradient(ellipse 55% 50% at 90% 30%, rgba(249,115,22,0.055) 0%, transparent 65%)' }}
       />
@@ -207,25 +207,25 @@ function AboutStorySection() {
             </motion.span>
             <motion.h2 variants={fadeUp(0.05)} className="section-title mb-4">
               GELECEĞİ{' '}
-              <span className="text-gradient-orange">GERİ DÖNÜŞTÜREN</span>{' '}
+              <span className="text-gradient-blue">GERİ DÖNÜŞTÜREN</span>{' '}
               MARKA
             </motion.h2>
             <motion.div variants={fadeUp(0.08)} className="accent-line mb-7" />
 
-            <motion.div variants={fadeUp(0.1)} className="space-y-5 font-body text-metal-400 text-base leading-relaxed">
+            <motion.div variants={fadeUp(0.1)} className="space-y-5 font-body text-slate-500 text-base leading-relaxed">
               <p>
                 Bıyık Metal Hurdacılık, 2009 yılında İstanbul'da küçük bir atölye olarak kuruldu.
                 Kurucumuz, metal hurda sektöründeki belirsiz fiyatlandırma ve şeffaf olmayan tartım
                 süreçlerine bir çözüm üretmek amacıyla yola çıktı.
               </p>
               <p>
-                Bugün <strong className="text-metal-300 font-semibold">15 yılı aşkın deneyim</strong>,
+                Bugün <strong className="text-slate-600 font-semibold">15 yılı aşkın deneyim</strong>,
                 saatlik 2 ton kapasiteli endüstriyel kablo kırma ekipmanı, XRF analiz cihazı ve
                 kalibre edilmiş basküllerimizle İstanbul'un en güvenilir hurda işleme tesislerinden
                 biri haline geldik.
               </p>
               <p>
-                <strong className="text-metal-300 font-semibold">5.000 ton'dan fazla metali</strong>{' '}
+                <strong className="text-slate-600 font-semibold">5.000 ton'dan fazla metali</strong>{' '}
                 geri dönüştürerek hem çevreye hem de müşterilerimizin cebine katkı sağladık.
                 Dürüst tartım, günlük piyasa fiyatı ve aynı gün ödeme garantimiz hiçbir zaman
                 değişmedi.
@@ -256,17 +256,17 @@ function AboutStorySection() {
             className="relative"
           >
             {/* Main card */}
-            <div className="relative rounded-3xl bg-gradient-card border border-industrial-600 p-8 shadow-industrial">
+            <div className="relative rounded-3xl bg-gradient-card border border-slate-200 p-8 shadow-industrial">
               {/* Orange corner accent */}
-              <div className="absolute top-0 right-0 w-24 h-24 rounded-3xl bg-accent-orange/5 rounded-tl-none rounded-bl-none rounded-br-3xl" />
+              <div className="absolute top-0 right-0 w-24 h-24 rounded-3xl bg-primary-blue/5 rounded-tl-none rounded-bl-none rounded-br-3xl" />
 
               <div className="flex items-center gap-4 mb-7">
-                <div className="flex items-center justify-center w-14 h-14 rounded-2xl bg-gradient-orange shadow-glow-orange-sm">
-                  <Zap className="w-7 h-7 text-white" />
+                <div className="flex items-center justify-center w-14 h-14 rounded-2xl bg-gradient-blue shadow-glow-blue-sm">
+                  <Zap className="w-7 h-7 text-slate-900" />
                 </div>
                 <div>
-                  <p className="font-heading text-2xl text-white tracking-wider leading-none">BIYIK METAL</p>
-                  <p className="font-body text-metal-500 text-xs tracking-widest uppercase mt-0.5">Hurdacılık · Est. 2009</p>
+                  <p className="font-heading text-2xl text-slate-900 tracking-wider leading-none">BIYIK METAL</p>
+                  <p className="font-body text-slate-400 text-xs tracking-widest uppercase mt-0.5">Hurdacılık · Est. 2009</p>
                 </div>
               </div>
 
@@ -279,8 +279,8 @@ function AboutStorySection() {
                   { label: 'Çalışma Saatleri', value: 'Pzt – Cmt 08:00–18:00'  },
                 ].map(({ label, value }) => (
                   <div key={label} className="flex items-center justify-between py-3 border-b border-industrial-700 last:border-0">
-                    <span className="font-body text-metal-500 text-sm">{label}</span>
-                    <span className="font-body text-white text-sm font-semibold">{value}</span>
+                    <span className="font-body text-slate-400 text-sm">{label}</span>
+                    <span className="font-body text-slate-900 text-sm font-semibold">{value}</span>
                   </div>
                 ))}
               </div>
@@ -293,9 +293,9 @@ function AboutStorySection() {
             </div>
 
             {/* Floating mini tag — overlapping */}
-            <div className="absolute -bottom-4 -left-4 px-4 py-2.5 rounded-xl bg-accent-orange shadow-glow-orange-sm">
-              <p className="font-heading text-white text-lg leading-none">15+</p>
-              <p className="font-body text-orange-200 text-[10px] uppercase tracking-widest">Yıl Deneyim</p>
+            <div className="absolute -bottom-4 -left-4 px-4 py-2.5 rounded-xl bg-primary-blue shadow-glow-blue-sm">
+              <p className="font-heading text-slate-900 text-lg leading-none">15+</p>
+              <p className="font-body text-blue-200 text-[10px] uppercase tracking-widest">Yıl Deneyim</p>
             </div>
           </motion.div>
         </motion.div>
@@ -309,7 +309,7 @@ function AboutStorySection() {
           <motion.div variants={fadeUp()} className="mb-10">
             <span className="section-eyebrow mb-3 block">Değerlerimiz</span>
             <h2 className="section-title">
-              İLKELERİMİZ <span className="text-gradient-orange">FARK YARATIR</span>
+              İLKELERİMİZ <span className="text-gradient-blue">FARK YARATIR</span>
             </h2>
             <div className="accent-line mt-4" />
           </motion.div>
@@ -331,11 +331,11 @@ function AboutStorySection() {
                 <div className={`icon-box ${v.bg} ${v.color} mb-5`}>
                   <v.icon className="w-6 h-6" />
                 </div>
-                <h3 className="font-heading text-display-md text-white tracking-wide leading-none mb-3">
+                <h3 className="font-heading text-display-md text-slate-900 tracking-wide leading-none mb-3">
                   {v.title}
                 </h3>
                 <div className="accent-line mb-4" />
-                <p className="font-body text-metal-400 text-sm leading-relaxed">{v.desc}</p>
+                <p className="font-body text-slate-500 text-sm leading-relaxed">{v.desc}</p>
               </motion.div>
             ))}
           </div>
@@ -359,7 +359,7 @@ function StatCounter({ value, suffix, label, icon: Icon, delay = 0 }) {
       transition={{ delay: 0.1 + delay / 1000, duration: 0.65, ease: [0.16, 1, 0.3, 1] }}
       className="stat-card group"
     >
-      <div className="flex items-center justify-center w-12 h-12 rounded-2xl bg-accent-orange/10 border border-accent-orange/20 text-accent-orange mb-4 group-hover:bg-accent-orange group-hover:text-white transition-all duration-300">
+      <div className="flex items-center justify-center w-12 h-12 rounded-2xl bg-primary-blue/10 border border-primary-blue/20 text-primary-blue mb-4 group-hover:bg-primary-blue group-hover:text-slate-900 transition-all duration-300">
         <Icon className="w-5 h-5" />
       </div>
       <div className="stat-number">
@@ -402,7 +402,7 @@ function WhyUsSection() {
           </motion.span>
           <motion.h2 variants={fadeUp(0.05)} className="section-title mb-4">
             NEDEN{' '}
-            <span className="text-gradient-orange">BIZI</span>{' '}
+            <span className="text-gradient-blue">BIZI</span>{' '}
             SEÇMELI?
           </motion.h2>
           <motion.div variants={fadeUp(0.08)} className="accent-line mx-auto mb-6" />
@@ -439,17 +439,17 @@ function WhyUsSection() {
                   },
                 }}
                 className="flex items-center gap-4 p-4 rounded-2xl
-                           bg-industrial-800/50 border border-industrial-600
-                           hover:border-accent-orange/35 hover:bg-industrial-800
+                           bg-white/50 border border-slate-200
+                           hover:border-primary-blue/35 hover:bg-white
                            transition-all duration-300 group"
               >
                 <div className="flex items-center justify-center w-10 h-10 rounded-xl
-                               bg-accent-orange/10 border border-accent-orange/20 text-accent-orange
-                               group-hover:bg-accent-orange group-hover:text-white
+                               bg-primary-blue/10 border border-primary-blue/20 text-primary-blue
+                               group-hover:bg-primary-blue group-hover:text-slate-900
                                transition-all duration-300 shrink-0">
                   <item.icon className="w-4.5 h-4.5" />
                 </div>
-                <span className="font-body text-metal-300 text-sm group-hover:text-white transition-colors duration-300">
+                <span className="font-body text-slate-600 text-sm group-hover:text-slate-900 transition-colors duration-300">
                   {item.text}
                 </span>
                 <CheckCircle2 className="w-4 h-4 text-accent-green ml-auto shrink-0" />
@@ -463,25 +463,25 @@ function WhyUsSection() {
             animate={inView ? { opacity: 1, x: 0, scale: 1 } : {}}
             transition={{ delay: 0.3, duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
             className="relative rounded-3xl overflow-hidden p-8 lg:p-10
-                       border border-accent-orange/30
+                       border border-primary-blue/30
                        bg-gradient-to-br from-industrial-800 to-industrial-900
                        shadow-[0_0_50px_rgba(249,115,22,0.1)]"
           >
             {/* Decorative glows */}
-            <div className="absolute -top-10 -right-10 w-40 h-40 rounded-full bg-accent-orange/10 blur-3xl pointer-events-none" />
-            <div className="absolute -bottom-10 -left-10 w-32 h-32 rounded-full bg-accent-orange/6 blur-2xl pointer-events-none" />
+            <div className="absolute -top-10 -right-10 w-40 h-40 rounded-full bg-primary-blue/10 blur-3xl pointer-events-none" />
+            <div className="absolute -bottom-10 -left-10 w-32 h-32 rounded-full bg-primary-blue/6 blur-2xl pointer-events-none" />
 
             <div className="relative z-10">
-              <div className="flex items-center justify-center w-14 h-14 rounded-2xl bg-accent-orange/15 border border-accent-orange/30 text-accent-orange mb-6">
+              <div className="flex items-center justify-center w-14 h-14 rounded-2xl bg-primary-blue/15 border border-primary-blue/30 text-primary-blue mb-6">
                 <Heart className="w-7 h-7" />
               </div>
 
-              <h3 className="font-heading text-display-md text-white leading-none tracking-wide mb-4">
+              <h3 className="font-heading text-display-md text-slate-900 leading-none tracking-wide mb-4">
                 BİZİMLE<br />
-                <span className="text-gradient-orange">ÇALIŞMAK KOLAY</span>
+                <span className="text-gradient-blue">ÇALIŞMAK KOLAY</span>
               </h3>
 
-              <p className="font-body text-metal-400 text-sm leading-relaxed mb-8">
+              <p className="font-body text-slate-500 text-sm leading-relaxed mb-8">
                 WhatsApp'tan bir mesaj gönderin — 5 dakika içinde fiyat, aynı gün keşif, 24 saat içinde ödeme.
                 Evet, bu kadar basit.
               </p>

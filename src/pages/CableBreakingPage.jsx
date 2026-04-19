@@ -38,10 +38,10 @@ const STEPS = [
     description:
       'Kablolarınız uzman ekibimiz tarafından XRF analiz cihazıyla incelenir, cinsine ve kalitesine göre sınıflandırılır. Şeffaf tartım sürecinde anında kg/ton bazlı fiyat teklifi sunulur.',
     detail: 'Sertifikalı & kalibreli baskül · İstanbul geneli ücretsiz keşif · Anlık fiyat garantisi',
-    color: 'from-accent-orange/20 to-accent-orange/5',
-    iconColor: 'text-accent-orange',
-    borderColor: 'border-accent-orange/30',
-    connectorColor: 'bg-accent-orange',
+    color: 'from-primary-blue/20 to-primary-blue/5',
+    iconColor: 'text-primary-blue',
+    borderColor: 'border-primary-blue/30',
+    connectorColor: 'bg-primary-blue',
   },
   {
     number: '02',
@@ -50,9 +50,9 @@ const STEPS = [
     description:
       'Endüstriyel kablo kırma makinelerimiz, plastik kılıf ile metal iletkeni mekanik olarak ayırır. İşlem sırasında kimyasal madde kullanılmaz; çevre dostu ve güvenli proses.',
     detail: 'Saatlik 2 ton kapasite · %99,2 metal geri kazanım oranı · Sıfır kimyasal atık',
-    color: 'from-metal-600/20 to-metal-600/5',
-    iconColor: 'text-metal-300',
-    borderColor: 'border-metal-600/30',
+    color: 'from-slate-300/20 to-slate-300/5',
+    iconColor: 'text-slate-600',
+    borderColor: 'border-slate-300/30',
     connectorColor: 'bg-metal-500',
   },
   {
@@ -135,7 +135,7 @@ function StepConnector({ color }) {
   return (
     <div className="hidden lg:flex items-center justify-center w-16 shrink-0 mt-10">
       <div className={`h-0.5 w-full ${color} opacity-40`} />
-      <ArrowRight className="w-5 h-5 text-metal-600 -ml-1 shrink-0" />
+      <ArrowRight className="w-5 h-5 text-slate-300 -ml-1 shrink-0" />
     </div>
   )
 }
@@ -171,12 +171,12 @@ function CableHero() {
 
       {/* Spinning deco rings */}
       <motion.div
-        className="absolute top-20 right-[8%] w-48 h-48 rounded-full border border-accent-orange/10 pointer-events-none"
+        className="absolute top-20 right-[8%] w-48 h-48 rounded-full border border-primary-blue/10 pointer-events-none"
         animate={{ rotate: 360 }}
         transition={{ duration: 22, repeat: Infinity, ease: 'linear' }}
       />
       <motion.div
-        className="absolute top-20 right-[8%] w-28 h-28 rounded-full border border-accent-orange/15 pointer-events-none"
+        className="absolute top-20 right-[8%] w-28 h-28 rounded-full border border-primary-blue/15 pointer-events-none"
         style={{ top: 'calc(5rem + 2.5rem)', right: 'calc(8% + 2.5rem)' }}
         animate={{ rotate: -360 }}
         transition={{ duration: 16, repeat: Infinity, ease: 'linear' }}
@@ -191,27 +191,27 @@ function CableHero() {
         >
           {/* Breadcrumb */}
           <motion.div variants={fadeUp(0)} className="flex items-center gap-2 mb-6 text-sm font-body">
-            <Link to="/" className="text-metal-500 hover:text-accent-orange transition-colors">Ana Sayfa</Link>
-            <span className="text-metal-600">/</span>
-            <span className="text-metal-400">Kablo Kırma</span>
+            <Link to="/" className="text-slate-400 hover:text-primary-blue transition-colors">Ana Sayfa</Link>
+            <span className="text-slate-300">/</span>
+            <span className="text-slate-500">Kablo Kırma</span>
           </motion.div>
 
           {/* Eyebrow */}
           <motion.span variants={fadeUp(0.05)} className="section-eyebrow mb-5 block">
             <span className="relative flex h-2 w-2 mr-1">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent-orange opacity-75" />
-              <span className="relative inline-flex rounded-full h-2 w-2 bg-accent-orange" />
+              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary-blue opacity-75" />
+              <span className="relative inline-flex rounded-full h-2 w-2 bg-primary-blue" />
             </span>
             Endüstriyel Kablo Kırma Hizmeti
           </motion.span>
 
           {/* Heading */}
-          <motion.h1 variants={fadeUp(0.1)} className="font-heading text-display-2xl text-white leading-none tracking-wide mb-5">
+          <motion.h1 variants={fadeUp(0.1)} className="font-heading text-display-2xl text-slate-900 leading-none tracking-wide mb-5">
             KABLO{' '}
             <span className="relative">
-              <span className="text-gradient-orange">KIRMA</span>
+              <span className="text-gradient-blue">KIRMA</span>
               <motion.span
-                className="absolute -bottom-2 left-0 h-1 bg-gradient-orange rounded-full"
+                className="absolute -bottom-2 left-0 h-1 bg-gradient-blue rounded-full"
                 initial={{ width: 0 }}
                 animate={{ width: '100%' }}
                 transition={{ delay: 0.8, duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
@@ -224,7 +224,7 @@ function CableHero() {
           {/* Sub */}
           <motion.p variants={fadeUp(0.15)} className="section-subtitle mb-8">
             Atık kablolarınızı{' '}
-            <strong className="text-metal-300 font-semibold">%99 saflıkta bakır ve alüminyum granüle</strong>{' '}
+            <strong className="text-slate-600 font-semibold">%99 saflıkta bakır ve alüminyum granüle</strong>{' '}
             dönüştürüyoruz. İstanbul genelinde ücretsiz keşif, kimyasal içermeyen temiz işlem, gün içi ödeme.
           </motion.p>
 
@@ -254,7 +254,7 @@ function CableHero() {
           <motion.div variants={fadeUp(0.25)} className="flex flex-wrap gap-3">
             {TRUST.map(({ icon: Icon, label }) => (
               <span key={label} className="badge-metal flex items-center gap-1.5">
-                <Icon className="w-3.5 h-3.5 text-accent-orange shrink-0" />
+                <Icon className="w-3.5 h-3.5 text-primary-blue shrink-0" />
                 {label}
               </span>
             ))}
@@ -271,7 +271,7 @@ function ProcessSection() {
   const inView = useInView(ref, { once: true, margin: '-60px 0px' })
 
   return (
-    <section id="surec" className="relative section-padding bg-industrial-900 overflow-hidden">
+    <section id="surec" className="relative section-padding bg-slate-50 overflow-hidden">
       {/* faint bg accent */}
       <div className="absolute inset-0 pointer-events-none"
         style={{ background: 'radial-gradient(ellipse 50% 60% at 50% 0%, rgba(249,115,22,0.06) 0%, transparent 70%)' }}
@@ -290,7 +290,7 @@ function ProcessSection() {
           </motion.span>
           <motion.h2 variants={fadeUp(0.05)} className="section-title mb-4">
             3 ADIMDA{' '}
-            <span className="text-gradient-orange">KABLO KIRMA</span>
+            <span className="text-gradient-blue">KABLO KIRMA</span>
           </motion.h2>
           <motion.div variants={fadeUp(0.08)} className="accent-line mx-auto mb-6" />
           <motion.p variants={fadeUp(0.1)} className="section-subtitle mx-auto text-center">
@@ -324,7 +324,7 @@ function ProcessSection() {
                 `}
               >
                 {/* Step number background watermark */}
-                <span className="absolute top-5 right-6 font-heading text-7xl text-white/5 select-none leading-none">
+                <span className="absolute top-5 right-6 font-heading text-7xl text-slate-900/5 select-none leading-none">
                   {step.number}
                 </span>
 
@@ -333,25 +333,25 @@ function ProcessSection() {
                   <div className={`step-number border-2 ${step.borderColor} ${step.iconColor} font-heading text-lg w-10 h-10`}>
                     {step.number}
                   </div>
-                  <div className={`flex items-center justify-center w-10 h-10 rounded-xl bg-industrial-800 border ${step.borderColor}`}>
+                  <div className={`flex items-center justify-center w-10 h-10 rounded-xl bg-white border ${step.borderColor}`}>
                     <step.icon className={`w-5 h-5 ${step.iconColor}`} />
                   </div>
                 </div>
 
-                <h3 className="font-heading text-display-md text-white leading-none tracking-wide mb-3">
+                <h3 className="font-heading text-display-md text-slate-900 leading-none tracking-wide mb-3">
                   {step.title}
                 </h3>
 
                 <div className={`w-10 h-0.5 ${step.connectorColor} rounded-full mb-5 opacity-60`} />
 
-                <p className="font-body text-metal-400 text-sm leading-relaxed mb-6 flex-1">
+                <p className="font-body text-slate-500 text-sm leading-relaxed mb-6 flex-1">
                   {step.description}
                 </p>
 
                 {/* Detail pills */}
                 <div className="flex flex-col gap-1.5">
                   {step.detail.split(' · ').map((d) => (
-                    <span key={d} className="flex items-center gap-2 text-xs font-body text-metal-500">
+                    <span key={d} className="flex items-center gap-2 text-xs font-body text-slate-400">
                       <CheckCircle2 className={`w-3.5 h-3.5 ${step.iconColor} shrink-0`} />
                       {d}
                     </span>
@@ -398,13 +398,13 @@ function CableTypesSection() {
           </motion.span>
           <motion.h2 variants={fadeUp(0.05)} className="section-title mb-4">
             HANGİ{' '}
-            <span className="text-gradient-orange">KABLOLAR</span>
+            <span className="text-gradient-blue">KABLOLAR</span>
             {' '}KABUL EDİLİR?
           </motion.h2>
           <motion.div variants={fadeUp(0.08)} className="accent-line mb-6" />
           <motion.p variants={fadeUp(0.1)} className="section-subtitle">
             Tesisat telinden endüstriyel güç kablolarına kadar neredeyse{' '}
-            <strong className="text-metal-300 font-semibold">her tür kablo ve sarımı</strong> işliyoruz.
+            <strong className="text-slate-600 font-semibold">her tür kablo ve sarımı</strong> işliyoruz.
             Emin değilseniz WhatsApp'tan fotoğraf gönderin — 5 dakikada yanıt verelim.
           </motion.p>
         </motion.div>
@@ -427,19 +427,19 @@ function CableTypesSection() {
                 },
               }}
               className="group flex items-start gap-4 p-6 rounded-2xl
-                         bg-gradient-card border border-industrial-600
+                         bg-gradient-card border border-slate-200
                          transition-all duration-400 ease-spring
-                         hover:-translate-y-1 hover:border-accent-orange/40
+                         hover:-translate-y-1 hover:border-primary-blue/40
                          hover:shadow-[0_6px_32px_rgba(249,115,22,0.12)]"
             >
-              <div className="icon-box shrink-0 group-hover:bg-accent-orange/15 transition-colors duration-300">
+              <div className="icon-box shrink-0 group-hover:bg-primary-blue/15 transition-colors duration-300">
                 <cable.icon className="w-5 h-5" />
               </div>
               <div>
-                <h3 className="font-heading text-xl text-white tracking-wide leading-none mb-2">
+                <h3 className="font-heading text-xl text-slate-900 tracking-wide leading-none mb-2">
                   {cable.title}
                 </h3>
-                <p className="font-body text-metal-500 text-sm leading-relaxed">
+                <p className="font-body text-slate-400 text-sm leading-relaxed">
                   {cable.desc}
                 </p>
               </div>
@@ -449,7 +449,7 @@ function CableTypesSection() {
 
         {/* "Don't see your type?" note */}
         <motion.p
-          className="mt-8 text-center font-body text-metal-600 text-sm"
+          className="mt-8 text-center font-body text-slate-300 text-sm"
           initial={{ opacity: 0 }}
           animate={inView ? { opacity: 1 } : { opacity: 0 }}
           transition={{ delay: 0.8, duration: 0.5 }}
@@ -460,7 +460,7 @@ function CableTypesSection() {
             target="_blank"
             rel="noopener noreferrer"
             id="cable-types-wa-link"
-            className="text-accent-orange hover:underline transition-colors"
+            className="text-primary-blue hover:underline transition-colors"
           >
             WhatsApp'tan sorun
           </a>{' '}
@@ -480,7 +480,7 @@ function CableCTASection() {
     <section
       id="kablo-cta"
       ref={ref}
-      className="relative section-padding-sm bg-industrial-900 overflow-hidden"
+      className="relative section-padding-sm bg-slate-50 overflow-hidden"
     >
       {/* Orange gradient background */}
       <div className="absolute inset-0 pointer-events-none"
@@ -490,7 +490,7 @@ function CableCTASection() {
       <div className="relative z-10 container-custom">
         <motion.div
           className="relative rounded-3xl overflow-hidden
-                     border border-accent-orange/30
+                     border border-primary-blue/30
                      bg-gradient-to-br from-industrial-800 via-industrial-800 to-industrial-900
                      shadow-[0_0_60px_rgba(249,115,22,0.12)]"
           initial={{ opacity: 0, y: 40 }}
@@ -498,25 +498,25 @@ function CableCTASection() {
           transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
         >
           {/* Decorative corner glow */}
-          <div className="absolute -top-16 -left-16 w-56 h-56 rounded-full bg-accent-orange/10 blur-3xl pointer-events-none" />
-          <div className="absolute -bottom-16 -right-16 w-56 h-56 rounded-full bg-accent-orange/8 blur-3xl pointer-events-none" />
+          <div className="absolute -top-16 -left-16 w-56 h-56 rounded-full bg-primary-blue/10 blur-3xl pointer-events-none" />
+          <div className="absolute -bottom-16 -right-16 w-56 h-56 rounded-full bg-primary-blue/8 blur-3xl pointer-events-none" />
 
           <div className="relative z-10 p-10 lg:p-14 flex flex-col lg:flex-row items-center justify-between gap-10">
 
             {/* Left: copy */}
             <div className="text-center lg:text-left max-w-xl">
               {/* Icon */}
-              <div className="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-accent-orange/15 border border-accent-orange/30 text-accent-orange mb-6">
+              <div className="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-primary-blue/15 border border-primary-blue/30 text-primary-blue mb-6">
                 <Zap className="w-7 h-7" />
               </div>
 
-              <h2 className="font-heading text-display-lg text-white leading-none tracking-wide mb-4">
+              <h2 className="font-heading text-display-lg text-slate-900 leading-none tracking-wide mb-4">
                 ELİNİZDEKİ KABLOLAR İÇİN{' '}
-                <span className="text-gradient-orange">ANINDA FİYAT</span>{' '}
+                <span className="text-gradient-blue">ANINDA FİYAT</span>{' '}
                 ALIN
               </h2>
 
-              <p className="font-body text-metal-400 text-base leading-relaxed mb-6">
+              <p className="font-body text-slate-500 text-base leading-relaxed mb-6">
                 Fotoğraf atın, 5 dakika içinde kg/ton fiyatı öğrenin.
                 İstanbul genelinde ücretsiz keşif, aynı gün ödeme.
               </p>
@@ -524,7 +524,7 @@ function CableCTASection() {
               {/* Mini trust chips */}
               <div className="flex flex-wrap justify-center lg:justify-start gap-2">
                 {['Ücretsiz Keşif', 'Aynı Gün Ödeme', 'Lisanslı İşletme', 'Saflık Sertifikası'].map((t) => (
-                  <span key={t} className="badge-orange text-[11px]">
+                  <span key={t} className="badge-blue text-[11px]">
                     <CheckCircle2 className="w-3 h-3" />
                     {t}
                   </span>
@@ -550,13 +550,13 @@ function CableCTASection() {
                 WhatsApp'tan Fiyat Al
               </a>
 
-              <p className="font-body text-metal-600 text-xs text-center">
+              <p className="font-body text-slate-300 text-xs text-center">
                 Pazartesi – Cumartesi &nbsp;·&nbsp; 08:00 – 18:00
               </p>
 
               <div className="flex items-center gap-3 mt-1">
                 <div className="h-px w-16 bg-industrial-600" />
-                <span className="font-body text-metal-600 text-xs">veya</span>
+                <span className="font-body text-slate-300 text-xs">veya</span>
                 <div className="h-px w-16 bg-industrial-600" />
               </div>
 

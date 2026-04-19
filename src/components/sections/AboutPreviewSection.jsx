@@ -24,12 +24,12 @@ function QuickStatItem({ value, suffix, label, delay }) {
   const countRef = useCountUp(value, 1600, delay)
   return (
     <div className="flex flex-col items-center text-center px-4 py-5 rounded-2xl
-                    bg-industrial-800/40 border border-industrial-600/60
-                    hover:border-accent-orange/40 transition-colors duration-300">
-      <span className="font-heading text-4xl lg:text-5xl text-accent-orange leading-none">
+                    bg-white/40 border border-slate-200/60
+                    hover:border-primary-blue/40 transition-colors duration-300">
+      <span className="font-heading text-4xl lg:text-5xl text-primary-blue leading-none">
         <span ref={countRef}>0</span>{suffix}
       </span>
-      <span className="font-body text-metal-500 text-xs mt-2 uppercase tracking-widest">
+      <span className="font-body text-slate-400 text-xs mt-2 uppercase tracking-widest">
         {label}
       </span>
     </div>
@@ -46,7 +46,7 @@ export default function AboutPreviewSection() {
       id="hakkimizda-ozet"
       ref={ref}
       aria-labelledby="about-preview-heading"
-      className="relative section-padding bg-industrial-900 overflow-hidden"
+      className="relative section-padding bg-slate-50 overflow-hidden"
     >
       {/* Faint bg accent */}
       <div
@@ -82,7 +82,7 @@ export default function AboutPreviewSection() {
               className="section-title mb-4"
             >
               GÜVENİLİR,{' '}
-              <span className="text-gradient-orange">DÜRÜST</span>
+              <span className="text-gradient-blue">DÜRÜST</span>
               <br />VE ÇEVRE DOSTU
             </motion.h2>
 
@@ -93,10 +93,10 @@ export default function AboutPreviewSection() {
 
             <motion.p
               variants={{ hidden: { opacity: 0, y: 16 }, visible: { opacity: 1, y: 0, transition: { duration: 0.65, ease: [0.16, 1, 0.3, 1] } } }}
-              className="font-body text-metal-400 text-base leading-relaxed mb-8"
+              className="font-body text-slate-500 text-base leading-relaxed mb-8"
             >
               2009'dan bu yana{' '}
-              <strong className="text-metal-300 font-semibold">dürüst tartım, şeffaf fiyatlandırma</strong>{' '}
+              <strong className="text-slate-600 font-semibold">dürüst tartım, şeffaf fiyatlandırma</strong>{' '}
               ve çevre dostu geri dönüşüm anlayışıyla İstanbul'a hizmet ediyoruz.
               Metal hurdanızı değerli hammaddeye dönüştürmek için doğru adrestesiniz.
             </motion.p>
@@ -112,10 +112,10 @@ export default function AboutPreviewSection() {
                   variants={{ hidden: { opacity: 0, x: -16 }, visible: { opacity: 1, x: 0, transition: { duration: 0.5, ease: [0.16, 1, 0.3, 1] } } }}
                   className="flex items-start gap-3"
                 >
-                  <div className="flex items-center justify-center w-8 h-8 rounded-lg bg-accent-orange/10 border border-accent-orange/20 text-accent-orange shrink-0 mt-0.5">
+                  <div className="flex items-center justify-center w-8 h-8 rounded-lg bg-primary-blue/10 border border-primary-blue/20 text-primary-blue shrink-0 mt-0.5">
                     <Icon className="w-4 h-4" />
                   </div>
-                  <span className="font-body text-metal-400 text-sm leading-snug">{text}</span>
+                  <span className="font-body text-slate-500 text-sm leading-snug">{text}</span>
                 </motion.li>
               ))}
             </motion.ul>
@@ -149,7 +149,7 @@ export default function AboutPreviewSection() {
 
             {/* Bottom accent card */}
             <motion.div
-              className="mt-5 p-5 rounded-2xl bg-gradient-card border border-industrial-600
+              className="mt-5 p-5 rounded-2xl bg-gradient-card border border-slate-200
                          flex items-center gap-4"
               initial={{ opacity: 0, y: 20 }}
               animate={inView ? { opacity: 1, y: 0 } : {}}
@@ -159,8 +159,8 @@ export default function AboutPreviewSection() {
                 <Recycle className="w-6 h-6" />
               </div>
               <div>
-                <p className="font-heading text-white text-lg leading-none tracking-wide">%100 Çevre Dostu</p>
-                <p className="font-body text-metal-500 text-xs mt-1 leading-snug">
+                <p className="font-heading text-slate-900 text-lg leading-none tracking-wide">%100 Çevre Dostu</p>
+                <p className="font-body text-slate-400 text-xs mt-1 leading-snug">
                   Her ton geri dönüştürülen metal, 4 ton CO₂ salınımını önlüyor.
                 </p>
               </div>

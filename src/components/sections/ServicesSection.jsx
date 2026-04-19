@@ -12,8 +12,8 @@ const SERVICES = [
     id: 'kablo-kirma',
     featured: true,                           // büyük kart — en çok öne çıkan
     icon: Zap,
-    iconColor: 'text-accent-orange',
-    iconBg: 'bg-accent-orange/10 border-accent-orange/25',
+    iconColor: 'text-primary-blue',
+    iconBg: 'bg-primary-blue/10 border-primary-blue/25',
     eyebrow: 'Uzman Hizmet',
     title: 'Kablo Kırma',
     subtitle: 'Endüstriyel Bakır Geri Kazanımı',
@@ -27,7 +27,7 @@ const SERVICES = [
     ],
     link: '/kablo-kirma',
     linkLabel: 'Kablo Kırma Detayları',
-    accentBorder: 'border-accent-orange/40',
+    accentBorder: 'border-primary-blue/40',
     glowHover: 'hover:shadow-[0_8px_40px_rgba(249,115,22,0.22)]',
   },
   {
@@ -56,8 +56,8 @@ const SERVICES = [
     id: 'metal-isleme',
     featured: false,
     icon: Layers,
-    iconColor: 'text-metal-300',
-    iconBg: 'bg-metal-600/20 border-metal-600/30',
+    iconColor: 'text-slate-600',
+    iconBg: 'bg-slate-300/20 border-slate-300/30',
     eyebrow: 'Hammadde',
     title: 'Bakır & Alüminyum',
     subtitle: 'Ayırma & Sınıflandırma',
@@ -70,15 +70,15 @@ const SERVICES = [
     ],
     link: '/hizmetler#metal-isleme',
     linkLabel: 'Detaylı İncele',
-    accentBorder: 'border-metal-600/40',
+    accentBorder: 'border-slate-300/40',
     glowHover: 'hover:shadow-[0_8px_32px_rgba(148,163,184,0.12)]',
   },
   {
     id: 'kurumsal',
     featured: false,
     icon: Building2,
-    iconColor: 'text-accent-orange',
-    iconBg: 'bg-accent-orange/8 border-accent-orange/20',
+    iconColor: 'text-primary-blue',
+    iconBg: 'bg-primary-blue/8 border-primary-blue/20',
     eyebrow: 'B2B Çözümler',
     title: 'Kurumsal Hurda Yönetimi',
     subtitle: 'Fabrika · İnşaat · Sanayi',
@@ -91,7 +91,7 @@ const SERVICES = [
     ],
     link: '/hizmetler#kurumsal',
     linkLabel: 'Detaylı İncele',
-    accentBorder: 'border-accent-orange/30',
+    accentBorder: 'border-primary-blue/30',
     glowHover: 'hover:shadow-[0_8px_32px_rgba(249,115,22,0.15)]',
   },
 ]
@@ -125,8 +125,8 @@ const cardVariants = {
 function FeatureItem({ text }) {
   return (
     <li className="flex items-start gap-2.5">
-      <CheckCircle2 className="w-4 h-4 text-accent-orange shrink-0 mt-0.5" />
-      <span className="font-body text-metal-400 text-sm leading-snug">{text}</span>
+      <CheckCircle2 className="w-4 h-4 text-primary-blue shrink-0 mt-0.5" />
+      <span className="font-body text-slate-500 text-sm leading-snug">{text}</span>
     </li>
   )
 }
@@ -154,7 +154,7 @@ function ServiceCard({ service, index }) {
     >
       {/* Featured ribbon */}
       {featured && (
-        <span className="absolute top-5 right-5 badge-orange text-[10px] uppercase tracking-widest">
+        <span className="absolute top-5 right-5 badge-blue text-[10px] uppercase tracking-widest">
           ★ Öne Çıkan
         </span>
       )}
@@ -168,12 +168,12 @@ function ServiceCard({ service, index }) {
       <span className="section-eyebrow mb-2 text-xs">{eyebrow}</span>
 
       {/* Title */}
-      <h3 className="font-heading text-display-md text-white tracking-wide leading-none mb-1">
+      <h3 className="font-heading text-display-md text-slate-900 tracking-wide leading-none mb-1">
         {title}
       </h3>
 
       {/* Subtitle */}
-      <p className="font-body text-metal-500 text-xs uppercase tracking-widest mb-4">
+      <p className="font-body text-slate-400 text-xs uppercase tracking-widest mb-4">
         {subtitle}
       </p>
 
@@ -181,7 +181,7 @@ function ServiceCard({ service, index }) {
       <div className="accent-line mb-5" />
 
       {/* Description */}
-      <p className="font-body text-metal-400 text-sm leading-relaxed mb-6 flex-1">
+      <p className="font-body text-slate-500 text-sm leading-relaxed mb-6 flex-1">
         {description}
       </p>
 
@@ -200,7 +200,7 @@ function ServiceCard({ service, index }) {
           inline-flex items-center gap-2 self-start
           font-body font-semibold text-sm
           group transition-all duration-300
-          ${featured ? 'btn-primary px-5 py-2.5 rounded-xl' : 'text-metal-300 hover:text-accent-orange'}
+          ${featured ? 'btn-primary px-5 py-2.5 rounded-xl' : 'text-slate-600 hover:text-primary-blue'}
         `}
       >
         {linkLabel}
@@ -258,14 +258,14 @@ export default function ServicesSection() {
             className="section-title mb-4"
           >
             PROFESYONEl{' '}
-            <span className="text-gradient-orange">HİZMETLERİMİZ</span>
+            <span className="text-gradient-blue">HİZMETLERİMİZ</span>
           </motion.h2>
 
           <motion.div variants={headerVariants} className="accent-line mb-6" />
 
           <motion.p variants={headerVariants} className="section-subtitle">
             Demir pasından bakır tellerine, kablo kılıfından saf hammaddeye —{' '}
-            <strong className="text-metal-300 font-semibold">her türlü metal atığı</strong> için
+            <strong className="text-slate-600 font-semibold">her türlü metal atığı</strong> için
             güvenilir, hızlı ve şeffaf çözümler sunuyoruz.
           </motion.p>
         </motion.div>
@@ -291,16 +291,16 @@ export default function ServicesSection() {
         {/* ── Bottom CTA strip ────────────────────────────────────────── */}
         <motion.div
           className="mt-14 flex flex-col sm:flex-row items-center justify-between gap-5
-                     p-6 rounded-2xl bg-industrial-800/50 border border-industrial-600"
+                     p-6 rounded-2xl bg-white/50 border border-slate-200"
           initial={{ opacity: 0, y: 24 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 24 }}
           transition={{ delay: 0.7, duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
         >
           <div>
-            <p className="font-heading text-display-md text-white leading-none mb-1">
+            <p className="font-heading text-display-md text-slate-900 leading-none mb-1">
               Hangi hizmet size uygun?
             </p>
-            <p className="font-body text-metal-500 text-sm">
+            <p className="font-body text-slate-400 text-sm">
               Uzmanlarımız ücretsiz danışmanlık ve keşif sunuyor.
             </p>
           </div>

@@ -22,7 +22,7 @@
   }
 
   body {
-    @apply font-body bg-industrial-900 text-white;
+    @apply font-body bg-slate-50 text-slate-900;
     margin: 0;
     padding: 0;
     line-height: 1.6;
@@ -52,7 +52,7 @@
 
   /* Focus ring for accessibility */
   :focus-visible {
-    @apply outline-2 outline-offset-2 outline-accent-orange;
+    @apply outline-2 outline-offset-2 outline-primary-blue;
   }
 
   /* Selection color */
@@ -70,26 +70,26 @@
   /* ── Buttons ─────────────────────────────── */
   .btn-primary {
     @apply inline-flex items-center justify-center gap-2 px-7 py-3.5
-           bg-gradient-orange text-white font-body font-semibold text-base
-           rounded-xl shadow-glow-orange-sm
+           bg-gradient-blue text-slate-900 font-body font-semibold text-base
+           rounded-xl shadow-glow-blue-sm
            transition-all duration-300 ease-spring
-           hover:shadow-glow-orange hover:scale-105 hover:-translate-y-0.5
+           hover:shadow-glow-blue hover:scale-105 hover:-translate-y-0.5
            active:scale-95 active:shadow-none
-           focus-visible:ring-2 focus-visible:ring-accent-orange focus-visible:ring-offset-2 focus-visible:ring-offset-industrial-900;
+           focus-visible:ring-2 focus-visible:ring-primary-blue focus-visible:ring-offset-2 focus-visible:ring-offset-industrial-900;
   }
 
   .btn-secondary {
     @apply inline-flex items-center justify-center gap-2 px-7 py-3.5
-           border-2 border-accent-orange-500 text-accent-orange-500 font-body font-semibold text-base
+           border-2 border-primary-blue-500 text-primary-blue-500 font-body font-semibold text-base
            rounded-xl bg-transparent
            transition-all duration-300 ease-spring
-           hover:bg-accent-orange hover:text-white hover:shadow-glow-orange hover:scale-105
+           hover:bg-primary-blue hover:text-slate-900 hover:shadow-glow-blue hover:scale-105
            active:scale-95;
   }
 
   .btn-green {
     @apply inline-flex items-center justify-center gap-2 px-7 py-3.5
-           bg-gradient-green text-white font-body font-semibold text-base
+           bg-gradient-green text-slate-900 font-body font-semibold text-base
            rounded-xl shadow-glow-green-sm
            transition-all duration-300 ease-spring
            hover:shadow-glow-green hover:scale-105 hover:-translate-y-0.5
@@ -98,33 +98,33 @@
 
   .btn-ghost {
     @apply inline-flex items-center justify-center gap-2 px-7 py-3.5
-           text-metal-300 font-body font-semibold text-base rounded-xl
-           border border-industrial-600 bg-transparent
+           text-slate-600 font-body font-semibold text-base rounded-xl
+           border border-slate-200 bg-transparent
            transition-all duration-300
-           hover:border-metal-400 hover:text-white hover:bg-industrial-700
+           hover:border-metal-400 hover:text-slate-900 hover:bg-slate-100
            active:scale-95;
   }
 
   /* ── Cards ───────────────────────────────── */
   .card-industrial {
-    @apply bg-gradient-card border border-industrial-600 rounded-2xl p-6
+    @apply bg-gradient-card border border-slate-200 rounded-2xl p-6
            shadow-industrial shadow-inset-metal
            transition-all duration-400 ease-spring
-           hover:border-accent-orange/40 hover:shadow-card-hover hover:-translate-y-1;
+           hover:border-primary-blue/40 hover:shadow-card-hover hover:-translate-y-1;
   }
 
   .card-feature {
-    @apply relative bg-industrial-800 border border-industrial-600 rounded-3xl p-8
+    @apply relative bg-white border border-slate-200 rounded-3xl p-8
            overflow-hidden shadow-industrial
            transition-all duration-400 ease-spring
-           hover:-translate-y-2 hover:border-accent-orange/50 hover:shadow-glow-orange;
+           hover:-translate-y-2 hover:border-primary-blue/50 hover:shadow-glow-blue;
   }
 
   .card-service {
-    @apply relative flex flex-col bg-gradient-card border border-industrial-600 rounded-2xl
+    @apply relative flex flex-col bg-gradient-card border border-slate-200 rounded-2xl
            overflow-hidden shadow-industrial
            transition-all duration-400 ease-spring
-           hover:-translate-y-2 hover:border-accent-orange/50 hover:shadow-card-hover;
+           hover:-translate-y-2 hover:border-primary-blue/50 hover:shadow-card-hover;
   }
 
   /* ── Layout Helpers ──────────────────────── */
@@ -142,24 +142,24 @@
 
   /* ── Section Header ──────────────────────── */
   .section-eyebrow {
-    @apply inline-flex items-center gap-2 text-accent-orange font-body font-semibold text-sm
+    @apply inline-flex items-center gap-2 text-primary-blue font-body font-semibold text-sm
            uppercase tracking-widest;
   }
 
   .section-title {
-    @apply font-heading text-display-xl text-white leading-none tracking-wide;
+    @apply font-heading text-display-xl text-slate-900 leading-none tracking-wide;
   }
 
   .section-subtitle {
-    @apply font-body text-metal-400 text-lg leading-relaxed max-w-2xl;
+    @apply font-body text-slate-500 text-lg leading-relaxed max-w-2xl;
   }
 
   .accent-line {
-    @apply w-14 h-1 bg-gradient-orange rounded-full;
+    @apply w-14 h-1 bg-gradient-blue rounded-full;
   }
 
   .accent-dot {
-    @apply w-2 h-2 rounded-full bg-accent-orange inline-block;
+    @apply w-2 h-2 rounded-full bg-primary-blue inline-block;
   }
 
   /* ── Dividers ────────────────────────────── */
@@ -168,9 +168,9 @@
   }
 
   /* ── Badge ───────────────────────────────── */
-  .badge-orange {
+  .badge-blue {
     @apply inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-body font-semibold
-           bg-accent-orange/15 text-accent-orange border border-accent-orange/30;
+           bg-primary-blue/15 text-primary-blue border border-primary-blue/30;
   }
 
   .badge-green {
@@ -180,14 +180,14 @@
 
   .badge-metal {
     @apply inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-body font-semibold
-           bg-metal-600/30 text-metal-300 border border-metal-600/40;
+           bg-slate-300/30 text-slate-600 border border-slate-300/40;
   }
 
   /* ── Icon Container ──────────────────────── */
   .icon-box {
     @apply flex items-center justify-center w-14 h-14 rounded-2xl
-           bg-accent-orange/10 border border-accent-orange/20
-           text-accent-orange transition-all duration-300;
+           bg-primary-blue/10 border border-primary-blue/20
+           text-primary-blue transition-all duration-300;
   }
 
   .icon-box-green {
@@ -198,27 +198,27 @@
 
   /* ── Stat Counter ────────────────────────── */
   .stat-card {
-    @apply flex flex-col items-center text-center bg-industrial-800/60
-           border border-industrial-600 rounded-2xl p-6
+    @apply flex flex-col items-center text-center bg-white/80
+           border border-slate-200 rounded-2xl p-6
            backdrop-blur-sm transition-all duration-300
-           hover:border-accent-orange/40;
+           hover:border-primary-blue/40;
   }
 
   .stat-number {
-    @apply font-heading text-5xl lg:text-6xl text-accent-orange leading-none;
+    @apply font-heading text-5xl lg:text-6xl text-primary-blue leading-none;
   }
 
   .stat-label {
-    @apply font-body text-metal-400 text-sm mt-2 uppercase tracking-wider;
+    @apply font-body text-slate-500 text-sm mt-2 uppercase tracking-wider;
   }
 
   /* ── Input / Form ────────────────────────── */
   .input-industrial {
-    @apply w-full bg-industrial-800 border border-industrial-600 text-white placeholder-metal-500
+    @apply w-full bg-white border border-slate-200 text-slate-900 placeholder-metal-500
            font-body text-base rounded-xl px-4 py-3
            transition-all duration-300
            hover:border-metal-500
-           focus:outline-none focus:border-accent-orange focus:ring-1 focus:ring-accent-orange;
+           focus:outline-none focus:border-primary-blue focus:ring-1 focus:ring-primary-blue;
   }
 
   .textarea-industrial {
@@ -226,26 +226,26 @@
   }
 
   .label-industrial {
-    @apply block font-body font-medium text-metal-300 text-sm mb-2;
+    @apply block font-body font-medium text-slate-600 text-sm mb-2;
   }
 
   /* ── Navigation ──────────────────────────── */
   .nav-link {
-    @apply relative font-body font-medium text-metal-300 text-sm uppercase tracking-wider
-           transition-colors duration-300 hover:text-white
+    @apply relative font-body font-medium text-slate-600 text-sm uppercase tracking-wider
+           transition-colors duration-300 hover:text-slate-900
            after:absolute after:left-0 after:-bottom-1 after:w-0 after:h-0.5
-           after:bg-accent-orange after:rounded-full after:transition-all after:duration-300
+           after:bg-primary-blue after:rounded-full after:transition-all after:duration-300
            hover:after:w-full;
   }
 
   .nav-link-active {
-    @apply text-white after:w-full;
+    @apply text-slate-900 after:w-full;
   }
 
   /* ── Process Step ────────────────────────── */
   .step-number {
     @apply flex items-center justify-center w-12 h-12 rounded-full
-           border-2 border-accent-orange text-accent-orange
+           border-2 border-primary-blue text-primary-blue
            font-heading text-2xl shrink-0;
   }
 
@@ -253,7 +253,7 @@
   .whatsapp-float {
     @apply fixed bottom-8 right-8 z-50
            flex items-center gap-3 px-5 py-4
-           bg-[#25D366] text-white font-body font-semibold text-sm
+           bg-[#25D366] text-slate-900 font-body font-semibold text-sm
            rounded-2xl shadow-[0_8px_32px_rgba(37,211,102,0.5)]
            transition-all duration-300 ease-spring
            hover:scale-110 hover:shadow-[0_12px_40px_rgba(37,211,102,0.7)]
@@ -267,8 +267,8 @@
 ───────────────────────────────────────────── */
 @layer utilities {
   /* Text gradients */
-  .text-gradient-orange {
-    background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+  .text-gradient-blue {
+    background: linear-gradient(135deg, #0ea5e9 0%, #005A9C 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -327,14 +327,14 @@
   }
 
   /* Animated underline */
-  .underline-orange {
+  .underline-blue {
     @apply relative inline-block;
   }
-  .underline-orange::after {
+  .underline-blue::after {
     content: '';
-    @apply absolute -bottom-1 left-0 w-0 h-0.5 bg-accent-orange rounded transition-all duration-400;
+    @apply absolute -bottom-1 left-0 w-0 h-0.5 bg-primary-blue rounded transition-all duration-400;
   }
-  .underline-orange:hover::after {
+  .underline-blue:hover::after {
     @apply w-full;
   }
 
@@ -360,21 +360,21 @@
 }
 
 /* ─────────────────────────────────────────────
-   CUSTOM SCROLLBAR (orange accent)
+   CUSTOM SCROLLBAR (blue accent)
 ───────────────────────────────────────────── */
 ::-webkit-scrollbar {
   width: 5px;
   height: 5px;
 }
 ::-webkit-scrollbar-track {
-  background: #141414;
+  background: #f1f5f9;
 }
 ::-webkit-scrollbar-thumb {
-  background: #f97316;
+  background: #0ea5e9;
   border-radius: 9999px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #ea580c;
+  background: #0284c7;
 }
 
 /* ─────────────────────────────────────────────
