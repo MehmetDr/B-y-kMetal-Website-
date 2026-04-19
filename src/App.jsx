@@ -6,6 +6,7 @@ import ServicesSection from './components/sections/ServicesSection'
 import AboutPreviewSection from './components/sections/AboutPreviewSection'
 import CableBreakingPage from './pages/CableBreakingPage'
 import AboutPage from './pages/AboutPage'
+import ContactPage from './pages/ContactPage'
 
 // ── Placeholder pages (will be replaced step by step) ──────────────
 function ComingSoon({ title }) {
@@ -32,7 +33,6 @@ function HomePage() {
   )
 }
 function ServicesPage()      { return <ComingSoon title="Hizmetler"    /> }
-function ContactPage()       { return <ComingSoon title="İletişim"     /> }
 function NotFoundPage()      { return <ComingSoon title="404 — Sayfa Bulunamadı" /> }
 
 // ── App ─────────────────────────────────────────────────────────────
