@@ -75,7 +75,7 @@
            transition-all duration-300 ease-spring
            hover:shadow-glow-blue hover:scale-105 hover:-translate-y-0.5
            active:scale-95 active:shadow-none
-           focus-visible:ring-2 focus-visible:ring-primary-blue focus-visible:ring-offset-2 focus-visible:ring-offset-industrial-900;
+           focus-visible:ring-2 focus-visible:ring-primary-blue focus-visible:ring-offset-2 focus-visible:ring-offset-slate-50;
   }
 
   .btn-secondary {
@@ -106,23 +106,23 @@
   }
 
   /* ── Cards ───────────────────────────────── */
-  .card-industrial {
+  .card-corporate {
     @apply bg-gradient-card border border-slate-200 rounded-2xl p-6
-           shadow-industrial shadow-inset-metal
+           shadow-sm shadow-inset-metal
            transition-all duration-400 ease-spring
            hover:border-primary-blue/40 hover:shadow-card-hover hover:-translate-y-1;
   }
 
   .card-feature {
     @apply relative bg-white border border-slate-200 rounded-3xl p-8
-           overflow-hidden shadow-industrial
+           overflow-hidden shadow-sm
            transition-all duration-400 ease-spring
            hover:-translate-y-2 hover:border-primary-blue/50 hover:shadow-glow-blue;
   }
 
   .card-service {
     @apply relative flex flex-col bg-gradient-card border border-slate-200 rounded-2xl
-           overflow-hidden shadow-industrial
+           overflow-hidden shadow-sm
            transition-all duration-400 ease-spring
            hover:-translate-y-2 hover:border-primary-blue/50 hover:shadow-card-hover;
   }
@@ -163,8 +163,8 @@
   }
 
   /* ── Dividers ────────────────────────────── */
-  .divider-industrial {
-    @apply border-0 h-px bg-gradient-to-r from-transparent via-industrial-600 to-transparent my-12;
+  .divider-corporate {
+    @apply border-0 h-px bg-gradient-to-r from-transparent via-slate-300 to-transparent my-12;
   }
 
   /* ── Badge ───────────────────────────────── */
@@ -213,7 +213,7 @@
   }
 
   /* ── Input / Form ────────────────────────── */
-  .input-industrial {
+  .input-corporate {
     @apply w-full bg-white border border-slate-200 text-slate-900 placeholder-metal-500
            font-body text-base rounded-xl px-4 py-3
            transition-all duration-300
@@ -221,11 +221,11 @@
            focus:outline-none focus:border-primary-blue focus:ring-1 focus:ring-primary-blue;
   }
 
-  .textarea-industrial {
-    @apply input-industrial resize-none;
+  .textarea-corporate {
+    @apply input-corporate resize-none;
   }
 
-  .label-industrial {
+  .label-corporate {
     @apply block font-body font-medium text-slate-600 text-sm mb-2;
   }
 

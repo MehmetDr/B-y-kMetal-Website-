@@ -23,7 +23,7 @@ const stagger = (s = 0.1, d = 0) => ({
 
 function ContactHero() {
   return (
-    <section className="relative pt-32 pb-20 lg:pt-40 lg:pb-24 overflow-hidden bg-industrial-950">
+    <section className="relative pt-32 pb-20 lg:pt-40 lg:pb-24 overflow-hidden bg-slate-50">
       {/* Background elements */}
       <div className="absolute inset-0 pointer-events-none">
         <div style={{
@@ -34,7 +34,7 @@ function ContactHero() {
             'repeating-linear-gradient(0deg,transparent,transparent 39px,rgba(148,163,184,1) 39px,rgba(148,163,184,1) 40px),' +
             'repeating-linear-gradient(90deg,transparent,transparent 39px,rgba(148,163,184,1) 39px,rgba(148,163,184,1) 40px)',
         }} />
-        <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-industrial-900 to-transparent" />
+        <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-slate-100 to-transparent" />
       </div>
 
       <div className="relative z-10 container-custom text-center">
@@ -90,7 +90,7 @@ function ContactInfoCards() {
           <motion.div
             key={item.title}
             variants={fadeUp()}
-            className="p-5 rounded-2xl bg-white/40 border border-industrial-700 hover:border-primary-blue/40 transition-colors duration-300 group"
+            className="p-5 rounded-2xl bg-white/40 border border-slate-200 hover:border-primary-blue/40 transition-colors duration-300 group"
           >
             <div className="flex items-center justify-center w-10 h-10 rounded-xl bg-primary-blue/10 border border-primary-blue/20 text-primary-blue mb-4 group-hover:bg-primary-blue group-hover:text-slate-900 transition-all duration-300">
               <item.icon className="w-5 h-5" />
@@ -108,10 +108,10 @@ function ContactInfoCards() {
           href={WA_URL}
           target="_blank"
           rel="noopener noreferrer"
-          className="w-full flex items-center justify-between p-5 rounded-2xl bg-gradient-to-r from-accent-green/20 to-industrial-800 border border-accent-green/30 hover:border-accent-green transition-colors duration-300 group"
+          className="w-full flex items-center justify-between p-5 rounded-2xl bg-gradient-to-r from-accent-green/20 to-white border border-accent-green/30 hover:border-accent-green transition-colors duration-300 group"
         >
           <div className="flex items-center gap-4">
-            <div className="flex items-center justify-center w-12 h-12 rounded-xl bg-accent-green text-industrial-950 shadow-[0_0_15px_rgba(34,197,94,0.4)]">
+            <div className="flex items-center justify-center w-12 h-12 rounded-xl bg-accent-green text-slate-900 shadow-[0_0_15px_rgba(34,197,94,0.4)]">
               <MessageSquare className="w-6 h-6" />
             </div>
             <div className="text-left">
@@ -167,7 +167,7 @@ function ContactForm() {
     <motion.form
       variants={fadeUp(0.2)}
       onSubmit={handleSubmit}
-      className="p-8 lg:p-10 rounded-3xl bg-gradient-card border border-slate-200 shadow-industrial space-y-5"
+      className="p-8 lg:p-10 rounded-3xl bg-gradient-card border border-slate-200 shadow-sm space-y-5"
     >
       <h3 className="font-heading text-3xl text-slate-900 tracking-wider mb-6">FORM DOLDURUN</h3>
       
@@ -179,7 +179,7 @@ function ContactForm() {
             id="name"
             name="name"
             required
-            className="w-full bg-slate-50 border border-industrial-700 rounded-xl px-4 py-3 text-slate-900 focus:outline-none focus:border-primary-blue focus:ring-1 focus:ring-primary-blue transition-all"
+            className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-slate-900 focus:outline-none focus:border-primary-blue focus:ring-1 focus:ring-primary-blue transition-all"
             placeholder="Adınız Soyadınız"
           />
         </div>
@@ -190,7 +190,7 @@ function ContactForm() {
             id="phone"
             name="phone"
             required
-            className="w-full bg-slate-50 border border-industrial-700 rounded-xl px-4 py-3 text-slate-900 focus:outline-none focus:border-primary-blue focus:ring-1 focus:ring-primary-blue transition-all"
+            className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-slate-900 focus:outline-none focus:border-primary-blue focus:ring-1 focus:ring-primary-blue transition-all"
             placeholder="05XX XXX XX XX"
           />
         </div>
@@ -202,7 +202,7 @@ function ContactForm() {
           type="email"
           id="email"
           name="email"
-          className="w-full bg-slate-50 border border-industrial-700 rounded-xl px-4 py-3 text-slate-900 focus:outline-none focus:border-primary-blue focus:ring-1 focus:ring-primary-blue transition-all"
+          className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-slate-900 focus:outline-none focus:border-primary-blue focus:ring-1 focus:ring-primary-blue transition-all"
           placeholder="ornek@mail.com"
         />
       </div>
@@ -213,7 +213,7 @@ function ContactForm() {
           type="text"
           id="topic"
           name="topic"
-          className="w-full bg-slate-50 border border-industrial-700 rounded-xl px-4 py-3 text-slate-900 focus:outline-none focus:border-primary-blue focus:ring-1 focus:ring-primary-blue transition-all"
+          className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-slate-900 focus:outline-none focus:border-primary-blue focus:ring-1 focus:ring-primary-blue transition-all"
           placeholder="Örn: Kablo Kırma, Bakır Hurda..."
         />
       </div>
@@ -225,7 +225,7 @@ function ContactForm() {
           name="message"
           required
           rows={4}
-          className="w-full bg-slate-50 border border-industrial-700 rounded-xl px-4 py-3 text-slate-900 focus:outline-none focus:border-primary-blue focus:ring-1 focus:ring-primary-blue transition-all resize-y"
+          className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-slate-900 focus:outline-none focus:border-primary-blue focus:ring-1 focus:ring-primary-blue transition-all resize-y"
           placeholder="Detaylı bilgi veya sorunuzu yazın..."
         />
       </div>
@@ -246,9 +246,9 @@ function ContactForm() {
 
 function ContactMap() {
   return (
-    <section className="relative w-full h-[500px] bg-industrial-950 border-t border-industrial-800">
+    <section className="relative w-full h-[500px] bg-slate-50 border-t border-slate-200">
       {/* Decorative layer above map */}
-      <div className="absolute inset-x-0 top-0 h-10 bg-gradient-to-b from-industrial-900 to-transparent z-10 pointer-events-none" />
+      <div className="absolute inset-x-0 top-0 h-10 bg-gradient-to-b from-slate-100 to-transparent z-10 pointer-events-none" />
       
       <iframe
         title="Bıyık Metal Konum"

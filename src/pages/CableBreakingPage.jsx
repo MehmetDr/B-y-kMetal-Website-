@@ -147,7 +147,7 @@ function CableHero() {
   return (
     <section
       id="kablo-kirma-hero"
-      className="relative min-h-[70vh] flex items-center overflow-hidden bg-industrial-950"
+      className="relative min-h-[70vh] flex items-center overflow-hidden bg-slate-50"
     >
       {/* Layered background */}
       <div className="absolute inset-0 pointer-events-none">
@@ -166,7 +166,7 @@ function CableHero() {
         <div className="absolute inset-0 opacity-[0.03]" style={{
           backgroundImage: 'repeating-linear-gradient(58deg,transparent,transparent 6px,rgba(148,163,184,1) 6px,rgba(148,163,184,1) 7px)',
         }} />
-        <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-industrial-950 to-transparent" />
+        <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-slate-50 to-transparent" />
       </div>
 
       {/* Spinning deco rings */}
@@ -377,7 +377,7 @@ function CableTypesSection() {
   const inView = useInView(ref, { once: true, margin: '-60px 0px' })
 
   return (
-    <section id="kablo-turleri" className="relative section-padding bg-industrial-950 overflow-hidden">
+    <section id="kablo-turleri" className="relative section-padding bg-slate-50 overflow-hidden">
       <div className="absolute inset-0 pointer-events-none opacity-[0.04]" style={{
         backgroundImage:
           'repeating-linear-gradient(0deg,transparent,transparent 39px,rgba(148,163,184,1) 39px,rgba(148,163,184,1) 40px),' +
@@ -491,7 +491,7 @@ function CableCTASection() {
         <motion.div
           className="relative rounded-3xl overflow-hidden
                      border border-primary-blue/30
-                     bg-gradient-to-br from-industrial-800 via-industrial-800 to-industrial-900
+                     bg-gradient-to-br from-white via-white to-slate-100
                      shadow-[0_0_60px_rgba(249,115,22,0.12)]"
           initial={{ opacity: 0, y: 40 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
@@ -555,9 +555,9 @@ function CableCTASection() {
               </p>
 
               <div className="flex items-center gap-3 mt-1">
-                <div className="h-px w-16 bg-industrial-600" />
+                <div className="h-px w-16 bg-slate-300" />
                 <span className="font-body text-slate-300 text-xs">veya</span>
-                <div className="h-px w-16 bg-industrial-600" />
+                <div className="h-px w-16 bg-slate-300" />
               </div>
 
               <Link

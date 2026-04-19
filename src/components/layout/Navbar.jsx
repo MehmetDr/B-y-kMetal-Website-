@@ -38,7 +38,7 @@ export default function Navbar() {
         id="main-navbar"
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
           scrolled
-            ? 'glass-darker shadow-industrial-lg py-3'
+            ? 'glass-darker shadow-md py-3'
             : 'bg-transparent py-5'
         }`}
       >

@@ -104,7 +104,7 @@ function AboutHero() {
   return (
     <section
       id="hakkimizda-hero"
-      className="relative min-h-[52vh] flex items-center overflow-hidden bg-industrial-950"
+      className="relative min-h-[52vh] flex items-center overflow-hidden bg-slate-50"
     >
       <div className="absolute inset-0 pointer-events-none">
         <div style={{
@@ -117,7 +117,7 @@ function AboutHero() {
             'repeating-linear-gradient(0deg,transparent,transparent 39px,rgba(148,163,184,1) 39px,rgba(148,163,184,1) 40px),' +
             'repeating-linear-gradient(90deg,transparent,transparent 39px,rgba(148,163,184,1) 39px,rgba(148,163,184,1) 40px)',
         }} />
-        <div className="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-t from-industrial-950 to-transparent" />
+        <div className="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-t from-slate-50 to-transparent" />
       </div>
 
       {/* Deco ring */}
@@ -256,7 +256,7 @@ function AboutStorySection() {
             className="relative"
           >
             {/* Main card */}
-            <div className="relative rounded-3xl bg-gradient-card border border-slate-200 p-8 shadow-industrial">
+            <div className="relative rounded-3xl bg-gradient-card border border-slate-200 p-8 shadow-sm">
               {/* Orange corner accent */}
               <div className="absolute top-0 right-0 w-24 h-24 rounded-3xl bg-primary-blue/5 rounded-tl-none rounded-bl-none rounded-br-3xl" />
 
@@ -278,7 +278,7 @@ function AboutStorySection() {
                   { label: 'Kapasite',         value: '2 ton/saat kablo kırma'  },
                   { label: 'Çalışma Saatleri', value: 'Pzt – Cmt 08:00–18:00'  },
                 ].map(({ label, value }) => (
-                  <div key={label} className="flex items-center justify-between py-3 border-b border-industrial-700 last:border-0">
+                  <div key={label} className="flex items-center justify-between py-3 border-b border-slate-200 last:border-0">
                     <span className="font-body text-slate-400 text-sm">{label}</span>
                     <span className="font-body text-slate-900 text-sm font-semibold">{value}</span>
                   </div>
@@ -377,7 +377,7 @@ function WhyUsSection() {
   const inView = useInView(ref, { once: true, margin: '-60px 0px' })
 
   return (
-    <section id="neden-biz" className="relative section-padding bg-industrial-950 overflow-hidden">
+    <section id="neden-biz" className="relative section-padding bg-slate-50 overflow-hidden">
       {/* Subtle bg */}
       <div className="absolute inset-0 pointer-events-none"
         style={{ background: 'radial-gradient(ellipse 55% 60% at 10% 60%, rgba(249,115,22,0.07) 0%, transparent 65%)' }}
@@ -464,7 +464,7 @@ function WhyUsSection() {
             transition={{ delay: 0.3, duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
             className="relative rounded-3xl overflow-hidden p-8 lg:p-10
                        border border-primary-blue/30
-                       bg-gradient-to-br from-industrial-800 to-industrial-900
+                       bg-gradient-to-br from-white to-slate-100
                        shadow-[0_0_50px_rgba(249,115,22,0.1)]"
           >
             {/* Decorative glows */}

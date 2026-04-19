@@ -92,7 +92,7 @@ export default function HeroSection() {
     >
       {/* ── Layered Background ──────────────────────────────────────────── */}
       {/* 1. Base dark */}
-      <div className="absolute inset-0 bg-industrial-950" />
+      <div className="absolute inset-0 bg-slate-50" />
 
       {/* 2. Radial blue glow — top-left (light source) */}
       <div
@@ -124,7 +124,7 @@ export default function HeroSection() {
       />
 
       {/* 5. Bottom fade to page background */}
-      <div className="absolute bottom-0 left-0 right-0 h-40 bg-gradient-to-t from-industrial-950 to-transparent pointer-events-none" />
+      <div className="absolute bottom-0 left-0 right-0 h-40 bg-gradient-to-t from-slate-50 to-transparent pointer-events-none" />
 
       {/* ── Floating geometric shapes (decorative) ──────────────────────── */}
       {!shouldReduceMotion && (

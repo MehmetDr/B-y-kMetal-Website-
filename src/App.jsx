@@ -1,3 +1,4 @@
+import React, { Suspense } from 'react'
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
 import { HelmetProvider } from 'react-helmet-async'
 import Layout from './components/layout/Layout'
@@ -5,9 +6,11 @@ import HeroSection from './components/sections/HeroSection'
 import ServicesSection from './components/sections/ServicesSection'
 import AboutPreviewSection from './components/sections/AboutPreviewSection'
 import SEO from './components/ui/SEO'
-import CableBreakingPage from './pages/CableBreakingPage'
-import AboutPage from './pages/AboutPage'
-import ContactPage from './pages/ContactPage'
+
+// Lazy loaded pages for performance optimization
+const CableBreakingPage = React.lazy(() => import('./pages/CableBreakingPage'))
+const AboutPage = React.lazy(() => import('./pages/AboutPage'))
+const ContactPage = React.lazy(() => import('./pages/ContactPage'))
 
 // ── Placeholder pages (will be replaced step by step) ──────────────
 function ComingSoon({ title }) {
@@ -52,6 +55,15 @@ function ServicesPage() {
 }
 function NotFoundPage()      { return <ComingSoon title="404 — Sayfa Bulunamadı" /> }
 
+// ── Page Loader ─────────────────────────────────────────────────────
+function PageLoader() {
+  return (
+    <div className="flex items-center justify-center min-h-[60vh]">
+      <div className="w-10 h-10 border-4 border-slate-200 border-t-primary-blue rounded-full animate-spin"></div>
+    </div>
+  )
+}
+
 // ── App ─────────────────────────────────────────────────────────────
 function App() {
   return (
@@ -59,10 +71,10 @@ function App() {
       <Router>
         <Routes>
           <Route element={<Layout><HomePage /></Layout>}                path="/" />
-          <Route element={<Layout><AboutPage /></Layout>}               path="/hakkimizda" />
+          <Route element={<Layout><Suspense fallback={<PageLoader />}><AboutPage /></Suspense></Layout>}               path="/hakkimizda" />
           <Route element={<Layout><ServicesPage /></Layout>}            path="/hizmetler" />
-          <Route element={<Layout><CableBreakingPage /></Layout>}       path="/kablo-kirma" />
-          <Route element={<Layout><ContactPage /></Layout>}             path="/iletisim" />
+          <Route element={<Layout><Suspense fallback={<PageLoader />}><CableBreakingPage /></Suspense></Layout>}       path="/kablo-kirma" />
+          <Route element={<Layout><Suspense fallback={<PageLoader />}><ContactPage /></Suspense></Layout>}             path="/iletisim" />
           <Route element={<Layout><NotFoundPage /></Layout>}            path="*" />
         </Routes>
       </Router>

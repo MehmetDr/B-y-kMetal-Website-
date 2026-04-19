@@ -37,7 +37,7 @@ export default function Footer() {
   const currentYear = new Date().getFullYear()
 
   return (
-    <footer id="main-footer" className="bg-industrial-950 border-t border-industrial-700 metal-texture">
+    <footer id="main-footer" className="bg-slate-50 border-t border-slate-200 metal-texture">
 
       {/* ── CTA Banner ───────────────────────────── */}
       <div className="bg-gradient-blue">
@@ -59,8 +59,8 @@ export default function Footer() {
                 id="footer-whatsapp-cta"
                 className="inline-flex items-center justify-center gap-2 px-7 py-3.5
                            bg-white text-primary-blue-600 font-body font-bold text-base rounded-xl
-                           shadow-industrial transition-all duration-300
-                           hover:bg-blue-50 hover:scale-105 hover:shadow-industrial-lg active:scale-95"
+                           shadow-sm transition-all duration-300
+                           hover:bg-blue-50 hover:scale-105 hover:shadow-md active:scale-95"
               >
                 <Phone className="w-5 h-5" />
                 WhatsApp'tan Yaz
@@ -138,7 +138,7 @@ export default function Footer() {
                     className="flex items-center gap-2 font-body text-slate-400 text-sm
                                transition-all duration-200 hover:text-primary-blue group"
                   >
-                    <ArrowRight className="w-3.5 h-3.5 text-industrial-600 group-hover:text-primary-blue transition-colors duration-200 shrink-0" />
+                    <ArrowRight className="w-3.5 h-3.5 text-slate-400 group-hover:text-primary-blue transition-colors duration-200 shrink-0" />
                     {label}
                   </Link>
                 </li>
@@ -160,7 +160,7 @@ export default function Footer() {
                     className="flex items-center gap-2 font-body text-slate-400 text-sm
                                transition-all duration-200 hover:text-primary-blue group"
                   >
-                    <ArrowRight className="w-3.5 h-3.5 text-industrial-600 group-hover:text-primary-blue transition-colors duration-200 shrink-0" />
+                    <ArrowRight className="w-3.5 h-3.5 text-slate-400 group-hover:text-primary-blue transition-colors duration-200 shrink-0" />
                     {label}
                   </Link>
                 </li>
@@ -175,7 +175,7 @@ export default function Footer() {
                 { n: '1200+', l: 'Müşteri' },
                 { n: '%98', l: 'Memnuniyet' },
               ].map(({ n, l }) => (
-                <div key={l} className="text-center bg-white/80 border border-industrial-700 rounded-xl py-3">
+                <div key={l} className="text-center bg-white/80 border border-slate-200 rounded-xl py-3">
                   <p className="font-heading text-xl text-primary-blue">{n}</p>
                   <p className="font-body text-slate-400 text-xs mt-0.5">{l}</p>
                 </div>
@@ -218,7 +218,7 @@ export default function Footer() {
       </div>
 
       {/* ── Bottom Bar ────────────────────────────── */}
-      <div className="border-t border-industrial-700">
+      <div className="border-t border-slate-200">
         <div className="container-custom py-5 px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-3">
             <p className="font-body text-slate-300 text-sm text-center sm:text-left">

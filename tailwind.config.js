@@ -97,8 +97,6 @@ export default {
         'glow-blue-sm':   '0 0 10px rgba(0, 90, 156, 0.35)',
         'glow-green':     '0 0 20px rgba(141, 198, 63, 0.45), 0 0 60px rgba(141, 198, 63, 0.15)',
         'glow-green-sm':  '0 0 10px rgba(141, 198, 63, 0.30)',
-        'industrial':     '0 4px 24px rgba(0,0,0,0.05)',
-        'industrial-lg':  '0 8px 48px rgba(0,0,0,0.08)',
         'card-hover':     '0 8px 32px rgba(0, 90, 156, 0.12)',
         'inset-metal':    'inset 0 1px 0 rgba(255, 255, 255, 0.5)',
       },

@@ -220,7 +220,7 @@ export default function ServicesSection() {
       id="hizmetler"
       ref={ref}
       aria-labelledby="services-heading"
-      className="relative section-padding bg-industrial-950 overflow-hidden"
+      className="relative section-padding bg-slate-50 overflow-hidden"
     >
       {/* Background accent */}
       <div
