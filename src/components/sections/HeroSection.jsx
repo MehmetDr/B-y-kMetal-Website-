@@ -15,12 +15,12 @@ const BADGES = [
 /* ─── Framer Motion Variants ────────────────────────────────────────── */
 const containerVariants = {
   hidden: {},
-  visible: { transition: { staggerChildren: 0.12, delayChildren: 0.2 } },
+  visible: { transition: { staggerChildren: 0.2, delayChildren: 0.3 } },
 }
 
 const itemVariants = {
   hidden:  { opacity: 0, y: 40 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.7, ease: [0.16, 1, 0.3, 1] } },
+  visible: { opacity: 1, y: 0, transition: { duration: 1.2, ease: [0.16, 1, 0.3, 1] } },
 }
 
 const badgeVariants = {
@@ -28,7 +28,7 @@ const badgeVariants = {
   visible: (i) => ({
     opacity: 1,
     scale: 1,
-    transition: { delay: 0.8 + i * 0.12, duration: 0.5, ease: [0.16, 1, 0.3, 1] },
+    transition: { delay: 1.0 + i * 0.15, duration: 0.8, ease: [0.16, 1, 0.3, 1] },
   }),
 }
 
@@ -91,39 +91,16 @@ export default function HeroSection() {
       className="relative min-h-screen flex flex-col justify-center overflow-hidden"
     >
       {/* ── Layered Background ──────────────────────────────────────────── */}
-      {/* 1. Base dark */}
-      <div className="absolute inset-0 bg-slate-50" />
-
-      {/* 2. Radial blue glow — top-left (light source) */}
-      <div
-        className="absolute inset-0 pointer-events-none"
-        style={{
-          background:
-            'radial-gradient(ellipse 70% 60% at 15% 20%, rgba(249,115,22,0.13) 0%, transparent 65%),' +
-            'radial-gradient(ellipse 50% 40% at 85% 80%, rgba(249,115,22,0.06) 0%, transparent 60%)',
-        }}
+      {/* 1. Base image */}
+      <div 
+        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+        style={{ backgroundImage: "url('/assets/hero-bg.jpg')" }}
       />
 
-      {/* 3. Metal grid / crosshatch texture */}
-      <div
-        className="absolute inset-0 pointer-events-none opacity-[0.07]"
-        style={{
-          backgroundImage:
-            'repeating-linear-gradient(0deg, transparent, transparent 39px, rgba(148,163,184,1) 39px, rgba(148,163,184,1) 40px),' +
-            'repeating-linear-gradient(90deg, transparent, transparent 39px, rgba(148,163,184,1) 39px, rgba(148,163,184,1) 40px)',
-        }}
-      />
+      {/* 2. Corporate dark blue overlay */}
+      <div className="absolute inset-0 bg-[#002B49]/80" />
 
-      {/* 4. Diagonal scratch lines (industrial feel) */}
-      <div
-        className="absolute inset-0 pointer-events-none opacity-[0.035]"
-        style={{
-          backgroundImage:
-            'repeating-linear-gradient(62deg, transparent, transparent 6px, rgba(148,163,184,1) 6px, rgba(148,163,184,1) 7px)',
-        }}
-      />
-
-      {/* 5. Bottom fade to page background */}
+      {/* 3. Bottom fade to page background */}
       <div className="absolute bottom-0 left-0 right-0 h-40 bg-gradient-to-t from-slate-50 to-transparent pointer-events-none" />
 
       {/* ── Floating geometric shapes (decorative) ──────────────────────── */}
@@ -158,9 +135,9 @@ export default function HeroSection() {
       )}
 
       {/* ── Main Content ────────────────────────────────────────────────── */}
-      <div className="relative z-10 container-custom section-padding pt-36 lg:pt-40">
+      <div className="relative z-10 container-custom section-padding pt-36 lg:pt-40 flex flex-col items-center text-center">
         <motion.div
-          className="max-w-4xl"
+          className="max-w-5xl flex flex-col items-center"
           variants={containerVariants}
           initial="hidden"
           animate="visible"
@@ -168,10 +145,10 @@ export default function HeroSection() {
 
           {/* Eyebrow badge */}
           <motion.div variants={itemVariants} className="mb-6">
-            <span className="section-eyebrow">
+            <span className="section-eyebrow bg-white/10 text-white border-white/20">
               <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary-blue opacity-75" />
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-primary-blue" />
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-75" />
+                <span className="relative inline-flex rounded-full h-2 w-2 bg-white" />
               </span>
               İstanbul'un Güvenilir Hurda Ortağı
             </span>
@@ -180,14 +157,14 @@ export default function HeroSection() {
           {/* Main heading */}
           <motion.h1
             variants={itemVariants}
-            className="font-heading text-display-2xl text-slate-900 leading-none tracking-wide mb-6"
+            className="font-heading text-6xl md:text-7xl lg:text-8xl text-white leading-none tracking-wide mb-8"
           >
             METAL{' '}
             <span className="relative">
-              <span className="text-gradient-blue">HURDALARI</span>
+              <span className="text-white">HURDALARI</span>
               {/* Underline accent */}
               <motion.span
-                className="absolute -bottom-2 left-0 h-1 bg-gradient-blue rounded-full"
+                className="absolute -bottom-2 left-0 h-1 bg-white rounded-full"
                 initial={{ width: 0 }}
                 animate={{ width: '100%' }}
                 transition={{ delay: 0.9, duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
@@ -195,24 +172,24 @@ export default function HeroSection() {
             </span>
             <br />
             DEĞERE{' '}
-            <span className="text-gradient-metal">DÖNÜŞTÜRÜN</span>
+            <span className="text-white">DÖNÜŞTÜRÜN</span>
           </motion.h1>
 
           {/* Subheading */}
           <motion.p
             variants={itemVariants}
-            className="section-subtitle mb-10"
+            className="text-lg md:text-xl text-slate-200 max-w-3xl mb-12 font-body"
           >
             Bıyık Metal Hurdacılık olarak; demir, bakır, alüminyum ve kablo hurdasını{' '}
-            <strong className="text-slate-600 font-semibold">en yüksek fiyatla</strong> satın alıyor,
+            <strong className="text-white font-semibold">en yüksek fiyatla</strong> satın alıyor,
             profesyonel kablo kırma hizmetiyle atık malzemenizi{' '}
-            <strong className="text-primary-blue font-semibold">ham maddeye</strong> dönüştürüyoruz.
+            <strong className="text-white font-semibold">ham maddeye</strong> dönüştürüyoruz.
           </motion.p>
 
           {/* CTA Buttons */}
           <motion.div
             variants={itemVariants}
-            className="flex flex-wrap items-center gap-4 mb-14"
+            className="flex flex-wrap justify-center items-center gap-4 mb-14"
           >
             <a
               href={`https://wa.me/${WHATSAPP_NUMBER}?text=Merhaba%2C%20hurda%20fiyat%C4%B1%20almak%20istiyorum.`}
