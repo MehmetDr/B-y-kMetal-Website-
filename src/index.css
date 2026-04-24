@@ -70,21 +70,21 @@
   /* ── Buttons ─────────────────────────────── */
   .btn-primary {
     @apply inline-flex items-center justify-center gap-2 px-7 py-3.5
-           bg-gradient-blue text-slate-900 font-body font-semibold text-base
-           rounded-xl shadow-glow-blue-sm
-           transition-all duration-300 ease-spring
-           hover:shadow-glow-blue hover:scale-105 hover:-translate-y-0.5
-           active:scale-95 active:shadow-none
-           focus-visible:ring-2 focus-visible:ring-primary-blue focus-visible:ring-offset-2 focus-visible:ring-offset-slate-50;
+           bg-primary-blue text-white font-body font-medium text-base
+           rounded-xl shadow-sm
+           transition-all duration-400 ease-out
+           hover:bg-accent hover:shadow-md hover:-translate-y-0.5
+           active:scale-[0.98] active:shadow-none
+           focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-slate-50;
   }
 
   .btn-secondary {
     @apply inline-flex items-center justify-center gap-2 px-7 py-3.5
-           border-2 border-primary-blue-500 text-primary-blue-500 font-body font-semibold text-base
+           border border-primary-blue text-primary-blue font-body font-medium text-base
            rounded-xl bg-transparent
-           transition-all duration-300 ease-spring
-           hover:bg-primary-blue hover:text-slate-900 hover:shadow-glow-blue hover:scale-105
-           active:scale-95;
+           transition-all duration-400 ease-out
+           hover:bg-primary-blue hover:text-white hover:shadow-md hover:-translate-y-0.5
+           active:scale-[0.98];
   }
 
   .btn-green {
