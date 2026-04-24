@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
 import { Link, useLocation } from 'react-router-dom'
-import { Menu, X, Zap, Phone } from 'lucide-react'
+import { Menu, X, Zap, Phone, Mail, MapPin } from 'lucide-react'
 import { motion, AnimatePresence } from 'framer-motion'
 
 const NAV_LINKS = [
@@ -36,13 +36,31 @@ export default function Navbar() {
     <>
       <header
         id="main-navbar"
-        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
+        className={`sticky top-0 left-0 right-0 z-50 transition-all duration-500 ${
           scrolled
-            ? 'glass-darker shadow-md py-3'
-            : 'bg-transparent py-5'
+            ? 'bg-white/95 backdrop-blur-md shadow-md'
+            : 'bg-white'
         }`}
       >
-        <div className="container-custom">
+        {/* ── Top Bar ────────────────────────────── */}
+        <div className="hidden lg:flex items-center justify-between bg-primary-blue text-white py-2 px-8 text-sm font-body">
+          <div className="flex items-center gap-6">
+            <div className="flex items-center gap-2 hover:text-blue-200 transition-colors cursor-pointer">
+              <Phone className="w-4 h-4" />
+              <span>+90 555 123 4567</span>
+            </div>
+            <div className="flex items-center gap-2 hover:text-blue-200 transition-colors cursor-pointer">
+              <Mail className="w-4 h-4" />
+              <span>info@biyikmetal.com</span>
+            </div>
+          </div>
+          <div className="flex items-center gap-2">
+            <MapPin className="w-4 h-4" />
+            <span>İstanbul, Türkiye</span>
+          </div>
+        </div>
+
+        <div className={`container-custom max-w-8xl transition-all duration-500 ${scrolled ? 'py-4' : 'py-6'}`}>
           <nav className="flex items-center justify-between">
 
             {/* ── Logo ──────────────────────────────── */}
