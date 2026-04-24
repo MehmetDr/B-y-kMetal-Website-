@@ -160,16 +160,7 @@ export default function HeroSection() {
             className="font-heading text-6xl md:text-7xl lg:text-8xl text-white leading-none tracking-wide mb-8"
           >
             METAL{' '}
-            <span className="relative">
-              <span className="text-white">HURDALARI</span>
-              {/* Underline accent */}
-              <motion.span
-                className="absolute -bottom-2 left-0 h-1 bg-white rounded-full"
-                initial={{ width: 0 }}
-                animate={{ width: '100%' }}
-                transition={{ delay: 0.9, duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
-              />
-            </span>
+            <span className="text-white">HURDALARI</span>
             <br />
             DEĞERE{' '}
             <span className="text-white">DÖNÜŞTÜRÜN</span>
