@@ -8,9 +8,9 @@ export default {
     extend: {
       // ─── Color Palette ───────────────────────────────────────────────
       colors: {
-        // Light corporate background & surface tones (Slate used as default, keeping primary-blue here)
+        // Light corporate background & surface tones
         'primary-blue': {
-          DEFAULT: '#005A9C', // Professional corporate blue
+          DEFAULT: '#002B49', // Corporate Navy Blue
           50:  '#f0f8ff',
           100: '#e0f0fe',
           200: '#bae0fd',
@@ -19,8 +19,8 @@ export default {
           500: '#0ea5e9',
           600: '#0284c7',
           700: '#0369a1',
-          800: '#075985',
-          900: '#005A9C', 
+          800: '#005A9C',
+          900: '#002B49', 
         },
         // Metallic silver tones
         'metal': {
@@ -33,18 +33,9 @@ export default {
           500: '#64748b',
           600: '#475569',
         },
-        // Accent: Eco Green (recycling, environment)
-        'accent-green': {
-          DEFAULT: '#8DC63F', // Reiling style vibrant green
-          50:  '#f4fbe8',
-          100: '#e6f7cc',
-          200: '#ccee99',
-          300: '#b1e466',
-          400: '#96d933',
-          500: '#8DC63F',
-          600: '#6a9b2b',
-          700: '#4a6f1c',
-          800: '#2f480f',
+        // Accent: Blue
+        'accent': {
+          DEFAULT: '#005A9C',
         },
       },
 
