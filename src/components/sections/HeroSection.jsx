@@ -94,7 +94,7 @@ export default function HeroSection() {
       {/* 1. Base image */}
       <div 
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: "url('/assets/geri-donusum.png')" }}
+        style={{ backgroundImage: "url('/geri-donusum.png')" }}
       />
 
       {/* 2. Corporate dark blue overlay */}
