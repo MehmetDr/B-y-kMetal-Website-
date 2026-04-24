@@ -10,7 +10,7 @@ import {
 const SERVICES = [
   {
     id: 'kablo-kirma',
-    featured: true,                           // büyük kart — en çok öne çıkan
+    featured: true,
     icon: Zap,
     iconColor: 'text-primary-blue',
     iconBg: 'bg-primary-blue/10 border-primary-blue/25',
@@ -27,15 +27,15 @@ const SERVICES = [
     ],
     link: '/kablo-kirma',
     linkLabel: 'Kablo Kırma Detayları',
-    accentBorder: 'border-primary-blue/40',
-    glowHover: 'hover:shadow-[0_8px_40px_rgba(249,115,22,0.22)]',
+    accentBorder: 'border-primary-blue/30',
+    glowHover: 'hover:shadow-[0_10px_30px_rgba(0,43,73,0.15)]',
   },
   {
     id: 'hurda-alim',
-    featured: true,                           // büyük kart — ikinci öne çıkan
+    featured: true,
     icon: Recycle,
-    iconColor: 'text-accent-green',
-    iconBg: 'bg-accent-green/10 border-accent-green/25',
+    iconColor: 'text-accent',
+    iconBg: 'bg-accent/10 border-accent/25',
     eyebrow: 'En Yüksek Fiyat',
     title: 'Hurda Alım & Satım',
     subtitle: 'Demir · Bakır · Alüminyum · Çelik',
@@ -49,8 +49,8 @@ const SERVICES = [
     ],
     link: '/hizmetler',
     linkLabel: 'Fiyat Listesini Gör',
-    accentBorder: 'border-accent-green/40',
-    glowHover: 'hover:shadow-[0_8px_40px_rgba(34,197,94,0.18)]',
+    accentBorder: 'border-accent/30',
+    glowHover: 'hover:shadow-[0_10px_30px_rgba(0,90,156,0.15)]',
   },
   {
     id: 'metal-isleme',
@@ -71,7 +71,7 @@ const SERVICES = [
     link: '/hizmetler#metal-isleme',
     linkLabel: 'Detaylı İncele',
     accentBorder: 'border-slate-300/40',
-    glowHover: 'hover:shadow-[0_8px_32px_rgba(148,163,184,0.12)]',
+    glowHover: 'hover:shadow-[0_8px_24px_rgba(148,163,184,0.12)]',
   },
   {
     id: 'kurumsal',
@@ -92,7 +92,7 @@ const SERVICES = [
     link: '/hizmetler#kurumsal',
     linkLabel: 'Detaylı İncele',
     accentBorder: 'border-primary-blue/30',
-    glowHover: 'hover:shadow-[0_8px_32px_rgba(249,115,22,0.15)]',
+    glowHover: 'hover:shadow-[0_10px_30px_rgba(0,43,73,0.12)]',
   },
 ]
 
@@ -145,10 +145,10 @@ function ServiceCard({ service, index }) {
       custom={index}
       variants={cardVariants}
       className={`
-        relative flex flex-col rounded-3xl p-7 lg:p-8
-        bg-gradient-card border transition-all duration-400 ease-spring
+        relative flex flex-col rounded-lg p-7 lg:p-8
+        bg-white border transition-all duration-400 ease-spring shadow-sm
         ${accentBorder} ${glowHover}
-        hover:-translate-y-2
+        hover:-translate-y-1
         ${featured ? 'lg:row-span-1' : ''}
       `}
     >
