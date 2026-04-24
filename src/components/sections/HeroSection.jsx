@@ -94,14 +94,14 @@ export default function HeroSection() {
       {/* 1. Base image */}
       <div 
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: "url('/assets/hero-bg.jpg')" }}
+        style={{ backgroundImage: "url('/assets/geri-dönüşüm.png')" }}
       />
 
       {/* 2. Corporate dark blue overlay */}
-      <div className="absolute inset-0 bg-[#002B49]/80" />
+      <div className="absolute inset-0 bg-primary-blue/80 z-0" />
 
       {/* 3. Bottom fade to page background */}
-      <div className="absolute bottom-0 left-0 right-0 h-40 bg-gradient-to-t from-slate-50 to-transparent pointer-events-none" />
+      <div className="absolute bottom-0 left-0 right-0 h-40 bg-gradient-to-t from-slate-50 to-transparent pointer-events-none z-0" />
 
       {/* ── Floating geometric shapes (decorative) ──────────────────────── */}
       {!shouldReduceMotion && (
