@@ -10,7 +10,7 @@ export default {
       colors: {
         // Light corporate background & surface tones
         'primary-blue': {
-          DEFAULT: '#002B49', // Corporate Navy Blue
+          DEFAULT: '#0f172a', // Premium Industrial Slate / Deep Blue
           50:  '#f0f8ff',
           100: '#e0f0fe',
           200: '#bae0fd',
@@ -20,7 +20,7 @@ export default {
           600: '#0284c7',
           700: '#0369a1',
           800: '#005A9C',
-          900: '#002B49', 
+          900: '#0f172a', 
         },
         // Metallic silver tones
         'metal': {
@@ -35,7 +35,7 @@ export default {
         },
         // Accent: Blue
         'accent': {
-          DEFAULT: '#005A9C',
+          DEFAULT: '#3b82f6',
         },
       },
 
